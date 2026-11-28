@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.7]
+
+This is primarily a hotfix patch to address a crash related to IO as well as fix issues introduced to the axes / tree feller interactions from the last two update.
+
+### General Changelog
+
+- Fixed Lumberaxe tagging frfr.
+- Made antimony nugget edible.
+
 ## [2.0.6]
 
 This is primarily a hotfix patch to address a crash related to the Create mod as well as fix issues introduced to the axes / tree feller interactions from last update.

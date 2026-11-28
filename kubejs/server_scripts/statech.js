@@ -7,25 +7,6 @@ ServerEvents.recipes((event) => {
     // -- MOD NAMESPACE UTILITY FUNCTIONS -- //
     let st = (id) => `statech:${id}`;
 
-    // -- CONVERSION RECIPES FOR EXISTING WORLDS -- //
-    event
-        .shapeless(cm('angel_ring'), [kj('angel_ring')])
-        .id(st('angel_ring_conversion'));
-    event
-        .shapeless(cm('fireproof_ring'), [kj('fireproof_ring')])
-        .id(st('fireproof_ring_conversion'));
-
-    // -- ANGEL RING -- //
-    event
-        .shaped(cm('angel_ring'), ['FGF', 'TRT', 'CTC'], {
-            F: mc('feather'),
-            R: mi('gold_ring'),
-            T: '#c:storage_blocks/titanium',
-            C: mi('digital_circuit'),
-            G: mi('gravichestplate'),
-        })
-        .id(st('angel_ring'));
-
     // -- GLOWING PILLARS -- //
     event
         .shaped('6x ' + kj('glowing_steel_pillar'), ['SDS', 'SGS', 'SDS'], {
@@ -574,7 +555,7 @@ ServerEvents.tags('item', (event) => {
     const AXES = event.get(mc('axes')).getObjectIds();
 
     AXES.forEach((axe) => {
-            event.add(kj('lumberaxe_blacklist'), axe);
+        event.add(kj('lumberaxe_blacklist'), axe);
     });
 
     const LUMBERAXES = [
