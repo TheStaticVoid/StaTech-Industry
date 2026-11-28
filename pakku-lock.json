@@ -874,6 +874,47 @@
             ]
         },
         {
+            "pakku_id": "M93uxWVXEL7Vif6f",
+            "pakku_links": [
+                "DugI3h8OJJju1iqr"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "azimuth-api"
+            },
+            "name": {
+                "curseforge": "Azimuth API"
+            },
+            "id": {
+                "curseforge": "1466331"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "azimuth-1.4.10.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9058/513/azimuth-1.4.10.jar",
+                    "id": "9058513",
+                    "parent_id": "1466331",
+                    "hashes": {
+                        "sha1": "911e255bd09a6bcb2ca85ea172d1812e0f4665f1",
+                        "md5": "09a98ae178cb1dd76eb405e24cd8f438"
+                    },
+                    "required_dependencies": [
+                        "328085"
+                    ],
+                    "size": 143818,
+                    "date_published": "2026-10-04T13:34:03.257Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "71svTq9XaEb58yp6",
             "type": "MOD",
             "slug": {
@@ -2808,6 +2849,51 @@
                     "required_dependencies": [],
                     "size": 3328498,
                     "date_published": "2026-04-18T03:51:39.807Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "GTO0WLPcTX8zoRpJ",
+            "pakku_links": [
+                "M93uxWVXEL7Vif6f",
+                "Vq0s4s97JJCBHLx4",
+                "DugI3h8OJJju1iqr"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "create-bits-n-bobs"
+            },
+            "name": {
+                "curseforge": "Create: Bits 'n' Bobs"
+            },
+            "id": {
+                "curseforge": "1398383"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "bits_n_bobs-2.3.5.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8886/545/bits_n_bobs-2.3.5.jar",
+                    "id": "8886545",
+                    "parent_id": "1398383",
+                    "hashes": {
+                        "sha1": "50119ba6849f2b165ab692ab312dbe4867444ac0",
+                        "md5": "95d18ce1642079cf05ebfd2ad8883cff"
+                    },
+                    "required_dependencies": [
+                        "1466331",
+                        "1486746",
+                        "328085"
+                    ],
+                    "size": 2433531,
+                    "date_published": "2026-09-15T13:45:36.043Z"
                 }
             ]
         },
@@ -9675,6 +9761,42 @@
                     ],
                     "size": 95065,
                     "date_published": "2026-11-14T22:03:22.600Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Vq0s4s97JJCBHLx4",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "strut-your-stuff"
+            },
+            "name": {
+                "curseforge": "Strut Your Stuff (Struts)"
+            },
+            "id": {
+                "curseforge": "1486746"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "struts-1.3.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8812/965/struts-1.3.1.jar",
+                    "id": "8812965",
+                    "parent_id": "1486746",
+                    "hashes": {
+                        "sha1": "131663d29e0dd944e03299b35bda18aefacd1932",
+                        "md5": "f1522fdbf5c2c1078fe6bd45345c40c7"
+                    },
+                    "required_dependencies": [],
+                    "size": 216678,
+                    "date_published": "2026-09-05T09:16:14.700Z"
                 }
             ]
         },

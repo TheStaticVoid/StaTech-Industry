@@ -7,7 +7,11 @@ This is primarily a hotfix patch to address a crash related to IO as well as fix
 ### General Changelog
 
 - Fixed Lumberaxe tagging frfr.
-- Made antimony nugget edible.
+- Made Antimony Nugget edible.
+- Fixed Delightful Creators pasta dish integration.
+- **Added Calamari, Eggs, and Milk as Mob Crusher outputs.**
+- Added Fish Mob Crusher model.
+- **Added Batching Canning Machine.**
 
 ## [2.0.6]
 

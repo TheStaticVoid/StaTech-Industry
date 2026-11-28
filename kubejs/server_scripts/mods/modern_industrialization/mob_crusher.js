@@ -81,6 +81,7 @@ ServerEvents.recipes((event) => {
                 { amount: 1, item: mc('feather') },
                 { amount: 1, item: mc('feather'), probability: 0.5 },
                 { amount: 1, item: mc('bone'), probability: 0.3 },
+                { amount: 8, item: mc('egg'), probability: 0.25 },
                 { amount: 1, item: cr('experience_nugget'), probability: 0.2 },
             ],
             mi('blood'),
