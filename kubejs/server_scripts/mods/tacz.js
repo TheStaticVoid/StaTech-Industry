@@ -12,6 +12,11 @@ ServerEvents.recipes((event) => {
         tz('gun_smith_table'),
         tz('attachment_workbench'),
         tz('ammo_workbench'),
+        tz('ammo_storage'),
+        tz('ammo_storage_gold'),
+        tz('ammo_storage_diamond'),
+        tz('gun_display_case'),
+        tz('target'),
     ];
     TACZ_REMOVED_RECIPES.forEach((id) => event.remove({ id: id }));
 
@@ -71,6 +76,47 @@ ServerEvents.recipes((event) => {
             }
         )
         .id(st('ammo_table'));
+
+    // -- AMMO STORAGE -- //
+    event
+        .shaped(tz('ammo_storage'), ['SSS', 'SAS', 'SSS'], {
+            S: mi('steel_large_plate'),
+            A: 'tacz:ammo_box[custom_data={Level:0}]',
+        })
+        .id(st('ammo_storage_1'));
+
+    // -- GOLD AMMO STORAGE -- //
+    event
+        .shaped(tz('ammo_storage_gold'), ['SSS', 'SAS', 'SSS'], {
+            S: mi('gold_plate'),
+            A: tz('ammo_storage'),
+        })
+        .id(st('ammo_storage_2'));
+
+    // -- DIAMOND AMMO STORAGE -- //
+    event
+        .shaped(tz('ammo_storage_diamond'), ['SSS', 'SAS', 'SSS'], {
+            S: mi('diamond_plate'),
+            A: tz('ammo_storage_gold'),
+        })
+        .id(st('ammo_storage_3'));
+
+    // -- GUN DISPLAY CASE -- //
+    event
+        .shaped(Item.of(tz('gun_display_case'), 4), [' S ', 'SAS', ' S '], {
+            S: mi('steel_large_plate'),
+            A: '#c:glass_panes',
+        })
+        .id(st('gun_display_case'));
+
+    // -- TARGET -- //
+    event
+        .shaped(tz('target'), [' S ', 'STS', ' L '], {
+            S: mi('steel_plate'),
+            T: mc('target'),
+            L: '#minecraft:logs',
+        })
+        .id(st('target'));
 });
 
 // -----------------------------------------
