@@ -192,4 +192,19 @@ ServerEvents.recipes((event) => {
         null,
         [{ amount: 10, fluid: mi('uu_matter') }]
     );
+
+    // -- SODIUM HYDROXIDE -- //
+    electrolyzer(
+        event,
+        st('sodium_hydroxide'),
+        16,
+        800,
+        null,
+        [{ amount: 1, item: mi('sodium_dust') }],
+        [{ amount: 2000, fluid: mi('sodium_hydroxide') }],
+        [
+            { amount: 1500, fluid: mc('water') },
+            { amount: 500, fluid: mi('oxygen') },
+        ]
+    );
 });

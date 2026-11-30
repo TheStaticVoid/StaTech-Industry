@@ -12,6 +12,11 @@ ServerEvents.recipes((event) => {
         tz('gun_smith_table'),
         tz('attachment_workbench'),
         tz('ammo_workbench'),
+        tz('ammo_storage'),
+        tz('ammo_storage_gold'),
+        tz('ammo_storage_diamond'),
+        tz('gun_display_case'),
+        tz('target'),
     ];
     TACZ_REMOVED_RECIPES.forEach((id) => event.remove({ id: id }));
 
@@ -71,6 +76,47 @@ ServerEvents.recipes((event) => {
             }
         )
         .id(st('ammo_table'));
+
+    // -- AMMO STORAGE -- //
+    event
+        .shaped(tz('ammo_storage'), ['SSS', 'SAS', 'SSS'], {
+            S: mi('steel_large_plate'),
+            A: 'tacz:ammo_box[custom_data={Level:0}]',
+        })
+        .id(st('ammo_storage_1'));
+
+    // -- GOLD AMMO STORAGE -- //
+    event
+        .shaped(tz('ammo_storage_gold'), ['SSS', 'SAS', 'SSS'], {
+            S: mi('gold_plate'),
+            A: tz('ammo_storage'),
+        })
+        .id(st('ammo_storage_2'));
+
+    // -- DIAMOND AMMO STORAGE -- //
+    event
+        .shaped(tz('ammo_storage_diamond'), ['SSS', 'SAS', 'SSS'], {
+            S: mi('diamond_plate'),
+            A: tz('ammo_storage_gold'),
+        })
+        .id(st('ammo_storage_3'));
+
+    // -- GUN DISPLAY CASE -- //
+    event
+        .shaped(Item.of(tz('gun_display_case'), 4), [' S ', 'SAS', ' S '], {
+            S: mi('steel_large_plate'),
+            A: '#c:glass_panes',
+        })
+        .id(st('gun_display_case'));
+
+    // -- TARGET -- //
+    event
+        .shaped(tz('target'), [' S ', 'STS', ' L '], {
+            S: mi('steel_plate'),
+            T: mc('target'),
+            L: '#minecraft:logs',
+        })
+        .id(st('target'));
 });
 
 // -----------------------------------------
@@ -222,6 +268,13 @@ ServerEvents.recipes((event) => {
             [2, mi('aluminum_plate')]
         ),
         Attachment(
+            'tacz:sight_1p87',
+            [6, mi('steel_plate')],
+            [4, mc('redstone')],
+            [2, mc('glass_pane')],
+            [4, mi('aluminum_plate')]
+        ),
+        Attachment(
             'tacz:sight_552',
             [4, mi('steel_plate')],
             [2, mc('redstone')],
@@ -252,6 +305,22 @@ ServerEvents.recipes((event) => {
             [5, mi('polytetrafluoroethylene_plate')]
         ),
         Attachment(
+            'tacz:sight_infitac_fmp13',
+            [6, mi('steel_plate')],
+            [2, mc('redstone')],
+            [4, mc('tinted_glass')],
+            [2, mi('electronic_circuit')],
+            [6, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:sight_apm4s',
+            [6, mi('steel_plate')],
+            [2, mc('redstone')],
+            [6, mc('tinted_glass')],
+            [2, mi('analog_circuit')],
+            [2, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
             'tacz:scope_acog_ta31',
             [4, mi('steel_plate')],
             [2, mc('redstone')],
@@ -259,8 +328,23 @@ ServerEvents.recipes((event) => {
             [2, mi('analog_circuit')]
         ),
         Attachment(
+            'tacz:scope_c79',
+            [8, mi('steel_plate')],
+            [2, mc('redstone')],
+            [4, mc('tinted_glass')],
+            [46, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
             'tacz:scope_vudu',
             [4, mi('steel_plate')],
+            [4, mc('redstone')],
+            [4, mc('tinted_glass')],
+            [2, mi('analog_circuit')],
+            [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:scope_amg_10',
+            [4, mi('invar_plate')],
             [4, mc('redstone')],
             [4, mc('tinted_glass')],
             [2, mi('analog_circuit')],
@@ -297,12 +381,49 @@ ServerEvents.recipes((event) => {
             [1, mi('analog_circuit')]
         ),
         Attachment(
+            'tacz:scope_mk4ert',
+            [8, mi('steel_plate')],
+            [2, mc('redstone')],
+            [4, mc('tinted_glass')],
+            [2, mi('analog_circuit')]
+        ),
+        Attachment(
+            'tacz:scope_1866_4x',
+            [8, cr('brass_sheet')],
+            [2, mc('redstone')],
+            [4, mc('tinted_glass')]
+        ),
+        Attachment(
             'tacz:scope_mk5hd',
             [4, mi('steel_plate')],
             [2, mc('redstone')],
             [4, mc('tinted_glass')],
             [1, mi('electronic_circuit')],
             [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:scope_xl50',
+            [8, mi('steel_plate')],
+            [2, mc('redstone')],
+            [4, mc('tinted_glass')],
+            [2, mi('electronic_circuit')],
+            [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:scope_xm157',
+            [16, mi('steel_plate')],
+            [4, mc('redstone')],
+            [6, mc('tinted_glass')],
+            [4, mi('electronic_circuit')],
+            [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:scope_reap_ir',
+            [6, mi('steel_plate')],
+            [2, mc('redstone')],
+            [4, mc('tinted_glass')],
+            [2, mi('electronic_circuit')],
+            [6, mi('polytetrafluoroethylene_plate')]
         ),
         Attachment(
             'tacz:scope_standard_8x',
@@ -357,6 +478,14 @@ ServerEvents.recipes((event) => {
         Attachment(
             'tacz:laser_lopro',
             [4, mi('steel_plate')],
+            [6, mc('redstone')],
+            [4, mc('tinted_glass')],
+            [8, mc('glowstone')],
+            [1, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:laser_ngal',
+            [4, mi('invar_plate')],
             [6, mc('redstone')],
             [4, mc('tinted_glass')],
             [8, mc('glowstone')],
@@ -450,6 +579,13 @@ ServerEvents.recipes((event) => {
             [4, mc('leather')]
         ),
         Attachment(
+            'tacz:muzzle_silencer_socom_rc1',
+            [4, mi('invar_plate')],
+            [4, mi('steel_ring')],
+            [6, mi('steel_rod')],
+            [4, mc('leather')]
+        ),
+        Attachment(
             'tacz:muzzle_brake_cthulhu',
             [4, mi('steel_plate')],
             [4, mi('aluminum_plate')],
@@ -495,10 +631,22 @@ ServerEvents.recipes((event) => {
             [3, mc('leather')]
         ),
         Attachment(
+            'tacz:oem_stock_unfolded',
+            [4, mi('steel_plate')],
+            [4, mi('steel_rod')],
+            [4, mc('leather')]
+        ),
+        Attachment(
             'tacz:oem_stock_heavy',
             [4, mi('steel_plate')],
             [15, mi('steel_rod')],
             [9, mc('leather')]
+        ),
+        Attachment(
+            'tacz:oem_stock_removed',
+            [1, mi('steel_plate')],
+            [1, mi('steel_ring')],
+            [1, mi('steel_bolt')]
         ),
         Attachment(
             'tacz:stock_ak12',
@@ -528,6 +676,14 @@ ServerEvents.recipes((event) => {
             [2, mc('white_wool')]
         ),
         Attachment(
+            'tacz:stock_heavy_ctr',
+            [32, mi('steel_plate')],
+            [12, mi('steel_rod')],
+            [4, mc('leather')],
+            [4, mc('white_wool')],
+            [4, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
             'tacz:stock_sba3',
             [4, mi('steel_plate')],
             [6, mi('steel_rod')],
@@ -540,6 +696,14 @@ ServerEvents.recipes((event) => {
             [8, mi('steel_rod')],
             [2, mc('leather')],
             [2, mc('white_wool')],
+            [1, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:stock_psg',
+            [16, mi('steel_plate')],
+            [8, mi('steel_rod')],
+            [3, mc('leather')],
+            [3, mc('white_wool')],
             [1, mi('polytetrafluoroethylene_plate')]
         ),
         Attachment(
@@ -640,6 +804,19 @@ ServerEvents.recipes((event) => {
             [4, mi('steel_plate')],
             [16, mi('steel_rod')],
             [5, mc('leather')]
+        ),
+        Attachment(
+            'tacz:grip_troy',
+            [8, mi('steel_plate')],
+            [4, mi('steel_rod')],
+            [2, mc('leather')],
+            [1, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:grip_magpul_afg',
+            [8, mi('steel_plate')],
+            [4, mi('steel_rod')],
+            [2, mi('polytetrafluoroethylene_plate')]
         ),
         Attachment(
             'tacz:grip_td',
@@ -757,6 +934,14 @@ ServerEvents.recipes((event) => {
             [8, cr('brass_sheet')],
             [4, mi('lead_ingot')],
             [2, mc('crying_obsidian')],
+            [1, mi('polytetrafluoroethylene_plate')]
+        ),
+        Attachment(
+            'tacz:ammo_mod_overpressure_recoil',
+            [4, mi('steel_plate')],
+            [4, mi('aluminum_plate')],
+            [3, mi('industrial_tnt')],
+            [2, mc('ancient_debris')],
             [1, mi('polytetrafluoroethylene_plate')]
         ),
     ];
@@ -934,8 +1119,15 @@ ServerEvents.recipes((event) => {
             [4, mc('redstone')],
             [4, mc('leather')],
             [8, mi('aluminum_ring')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:tec_9',
+            [24, mi('steel_plate')],
+            [2, mc('redstone')],
+            [4, mc('leather')],
+            [8, mi('aluminum_ring')],
+            [2, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
             'tacz:deagle',
@@ -943,7 +1135,6 @@ ServerEvents.recipes((event) => {
             [4, mc('leather')],
             [16, mi('aluminum_ring')],
             [16, mi('invar_plate')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -952,7 +1143,6 @@ ServerEvents.recipes((event) => {
             [2, mc('redstone')],
             [4, mc('leather')],
             [8, mi('aluminum_ring')],
-            null,
             [5, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -970,7 +1160,6 @@ ServerEvents.recipes((event) => {
             [2, mc('redstone')],
             [4, mc('leather')],
             [8, mi('invar_ring')],
-            null,
             [4, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -979,7 +1168,6 @@ ServerEvents.recipes((event) => {
             [2, mc('redstone')],
             [5, mc('oak_log')],
             [8, mi('aluminum_ring')],
-            null,
             [4, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -988,7 +1176,6 @@ ServerEvents.recipes((event) => {
             [12, mc('redstone')],
             [5, mc('oak_log')],
             [12, mi('aluminum_ring')],
-            null,
             [4, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1022,7 +1209,6 @@ ServerEvents.recipes((event) => {
             [8, mc('redstone')],
             [16, mi('aluminum_ring')],
             [4, mi('invar_plate')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1031,7 +1217,6 @@ ServerEvents.recipes((event) => {
             [8, mc('redstone')],
             [12, mi('aluminum_ring')],
             [8, mi('invar_plate')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1049,7 +1234,6 @@ ServerEvents.recipes((event) => {
             [4, mc('redstone')],
             [4, mc('sand')],
             [8, mi('aluminum_ring')],
-            null,
             [5, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1076,7 +1260,6 @@ ServerEvents.recipes((event) => {
             [4, mc('redstone')],
             [4, mc('obsidian')],
             [8, mi('aluminum_ring')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1087,6 +1270,24 @@ ServerEvents.recipes((event) => {
             [4, mc('leather')],
             [16, mc('netherite_ingot')],
             [25, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:mrad',
+            [48, mi('steel_large_plate')],
+            [64, mi('invar_plate')],
+            [32, mi('aluminum_rod')],
+            [4, mc('leather')],
+            [4, mc('netherite_ingot')],
+            [25, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:hm50b',
+            [64, mi('steel_large_plate')],
+            [64, mi('aluminum_large_plate')],
+            [32, mi('aluminum_rod')],
+            [4, mc('leather')],
+            [16, mc('netherite_ingot')],
+            [32, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
             'tacz:springfield1873',
@@ -1108,7 +1309,22 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [8, mc('leather')],
             [20, mc('oak_log')],
-            null,
+            [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:ak74m',
+            [64, mi('steel_plate')],
+            [16, mi('aluminum_rod')],
+            [8, mc('leather')],
+            [8, mi('aluminum_ring')],
+            [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:ak12',
+            [32, mi('steel_plate')],
+            [16, mi('aluminum_rod')],
+            [8, mc('leather')],
+            [16, mi('aluminum_ring')],
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1117,7 +1333,6 @@ ServerEvents.recipes((event) => {
             [24, mi('aluminum_rod')],
             [4, mc('leather')],
             [10, mc('oak_log')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1126,7 +1341,30 @@ ServerEvents.recipes((event) => {
             [32, mi('aluminum_rod')],
             [4, mc('leather')],
             [10, mc('quartz')],
-            null,
+            [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:mcx_spear_lt',
+            [32, mi('steel_plate')],
+            [32, mi('aluminum_rod')],
+            [4, mc('leather')],
+            [12, mc('quartz')],
+            [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:mk18',
+            [24, mi('steel_plate')],
+            [32, mi('aluminum_rod')],
+            [4, mc('leather')],
+            [4, mc('quartz')],
+            [4, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:qr_24',
+            [32, mi('steel_plate')],
+            [24, mi('aluminum_rod')],
+            [4, mc('leather')],
+            [8, mc('quartz')],
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1135,7 +1373,6 @@ ServerEvents.recipes((event) => {
             [8, mi('aluminum_rod')],
             [4, mc('leather')],
             [20, mc('oak_log')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1143,6 +1380,15 @@ ServerEvents.recipes((event) => {
             [24, mi('steel_large_plate')],
             [16, mi('aluminum_rod')],
             [4, mc('netherite_ingot')],
+            [4, mc('leather')],
+            [2, mc('blaze_rod')],
+            [10, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:scar_mk20',
+            [32, mi('steel_large_plate')],
+            [32, mi('aluminum_rod')],
+            [8, mc('netherite_ingot')],
             [4, mc('leather')],
             [2, mc('blaze_rod')],
             [10, mi('polytetrafluoroethylene_plate')]
@@ -1157,12 +1403,21 @@ ServerEvents.recipes((event) => {
             [10, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
+            'tacz:hcar',
+            [12, mi('steel_large_plate')],
+            [32, mi('invar_plate')],
+            [6, mc('netherite_ingot')],
+            [4, mc('leather')],
+            [2, mc('blaze_rod')],
+            [10, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
             'tacz:m16a1',
             [32, mi('steel_plate')],
             [16, mi('aluminum_rod')],
             [4, mc('leather')],
             [10, mc('oak_log')],
-            null,
+
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1171,7 +1426,7 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [4, mc('leather')],
             [10, mc('quartz')],
-            null,
+
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1180,7 +1435,7 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [4, mc('leather')],
             [10, mc('oak_log')],
-            null,
+
             [6, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1198,7 +1453,6 @@ ServerEvents.recipes((event) => {
             [16, mi('invar_rod')],
             [4, mc('leather')],
             [10, mc('oak_log')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1207,7 +1461,6 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [4, mc('leather')],
             [10, mc('oak_log')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1216,7 +1469,6 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [16, mi('aluminum_plate')],
             [4, mc('leather')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1261,7 +1513,6 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [8, mc('oak_log')],
             [4, mc('leather')],
-            null,
             [5, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1270,7 +1521,6 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [16, mc('oak_log')],
             [4, mc('leather')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1279,7 +1529,6 @@ ServerEvents.recipes((event) => {
             [16, mi('steel_rod')],
             [16, mc('oak_log')],
             [4, mc('leather')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1315,7 +1564,15 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [16, mi('aluminum_ring')],
             [4, mc('leather')],
-            null,
+
+            [8, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:hk_mp7a1',
+            [32, mi('steel_plate')],
+            [16, mi('aluminum_rod')],
+            [16, mi('aluminum_ring')],
+            [16, mi('invar_ring')],
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1324,7 +1581,6 @@ ServerEvents.recipes((event) => {
             [16, mi('aluminum_rod')],
             [8, mi('aluminum_ring')],
             [4, mc('leather')],
-            null,
             [5, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1342,7 +1598,6 @@ ServerEvents.recipes((event) => {
             [16, mi('invar_plate')],
             [16, mi('aluminum_ring')],
             [4, mc('leather')],
-            null,
             [8, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1369,7 +1624,6 @@ ServerEvents.recipes((event) => {
             [16, mi('invar_ring')],
             [16, mi('aluminum_rod')],
             [16, mi('aluminum_ring')],
-            null,
             [10, mi('polytetrafluoroethylene_plate')]
         ),
         Gun(
@@ -1407,6 +1661,48 @@ ServerEvents.recipes((event) => {
             [8, mc('blaze_rod')],
             [2, mi('diamond_large_plate')],
             [10, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:urgi',
+            [32, mi('steel_plate')],
+            [8, mi('aluminum_rod')],
+            [16, mi('invar_rod')],
+            [2, mi('invar_large_plate')],
+            [10, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:m1897',
+            [8, mi('steel_large_plate')],
+            [8, mi('aluminum_rod')],
+            [16, mi('aluminum_plate')],
+            [4, mi('invar_ring')],
+            [4, mc('oak_log')]
+        ),
+        Gun(
+            'tacz:pkm',
+            [8, mi('steel_large_plate')],
+            [16, mi('aluminum_rod')],
+            [8, mi('invar_rod')],
+            [8, mc('blaze_rod')],
+            [4, mc('oak_log')],
+            [10, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:svd',
+            [12, mi('steel_large_plate')],
+            [8, mi('aluminum_rod')],
+            [8, mi('invar_rod')],
+            [8, mc('blaze_rod')],
+            [4, mc('oak_log')],
+            [10, mi('polytetrafluoroethylene_plate')]
+        ),
+        Gun(
+            'tacz:m1866',
+            [48, mi('steel_plate')],
+            [16, cr('brass_sheet')],
+            [16, ca('brass_rod')],
+            [8, mc('leather')],
+            [16, mc('oak_log')]
         ),
     ];
 
@@ -1724,6 +2020,13 @@ ServerEvents.recipes((event) => {
         ),
 
         Ammo(
+            ['lc_specialized', 'tacz:300blk', 18],
+            mi('steel_nugget'),
+            mi('copper_curved_plate'),
+            3
+        ),
+
+        Ammo(
             ['shotgun_shells', 'tacz:12g', 18],
             mi('lead_nugget'),
             mi('steel_nugget'),
@@ -1734,7 +2037,7 @@ ServerEvents.recipes((event) => {
             ['explosives', 'tacz:40mm', 4],
             mi('lead_ingot'),
             mi('steel_plate'),
-            null,
+
             1,
             8
         ),
@@ -1743,7 +2046,7 @@ ServerEvents.recipes((event) => {
             ['explosives', 'tacz:rpg_rocket', 4],
             ca('brass_rod'),
             mi('steel_plate'),
-            null,
+
             1,
             16
         ),
