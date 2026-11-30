@@ -45,7 +45,8 @@
       "side": "CLIENT"
     },
     "sodium-extra": {
-      "side": "CLIENT"
+      "side": "CLIENT",
+      "update_strategy": "NONE"
     },
     "client-tweaks": {
       "side": "CLIENT"
@@ -145,7 +146,8 @@
       "side": "CLIENT"
     },
     "reeses-sodium-options": {
-      "side": "CLIENT"
+      "side": "CLIENT",
+      "update_strategy": "NONE"
     },
     "searchables": {
       "side": "CLIENT"
@@ -163,7 +165,11 @@
       "side": "CLIENT"
     },
     "sodium": {
-      "side": "CLIENT"
+      "side": "CLIENT",
+      "update_strategy": "NONE"
+    },
+    "spectrum": {
+      "update_strategy": "NONE"
     },
     "stellarview": {
       "side": "CLIENT"

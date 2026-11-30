@@ -16,7 +16,10 @@ RecipeViewerEvents.removeEntriesCompletely('item', (event) => {
         'ftbquests:detector',
         'moonlight:spawn_box',
         'nomansland:monster_anchor',
-        'kubejs:dev_stick',
+        kj('dev_stick'),
+        nm('monster_anchor'),
+        Item.of(tz('ammo_box')).set(mc('custom_data'), '{Creative:1b}'),
+        Item.of(tz('ammo_box')).set(mc('custom_data'), '{AllTypeCreative:1b}'),
     ];
     VARIOUS_UNOBTAINABLE.forEach((id) => event.remove(id));
 
@@ -119,6 +122,7 @@ RecipeViewerEvents.removeEntriesCompletely('item', (event) => {
         cud('raw_calamari'),
         cud('cooked_calamari'),
         cud('calamari_roll'),
+        su('pancake'),
     ];
     UNUSED_FD.forEach((id) => event.remove(id));
 

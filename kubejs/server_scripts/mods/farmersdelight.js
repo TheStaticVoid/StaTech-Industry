@@ -403,6 +403,10 @@ ServerEvents.recipes((event) => {
         ]
     );
 
+    // ------------------------ //
+    // -- SEQUENCED ASSEMBLY -- //
+    // ------------------------ //
+
     // -- BELL PEPPER PASTA -- //
     sequencedAssembly(
         event,

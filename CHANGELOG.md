@@ -1,5 +1,32 @@
 # Changelog
 
+## [2.0.7-hotfix]
+
+This is primarily a hotfix patch to address a crash related to a Sodium/Iceberg mod issue and fix a couple issues from merging some content from upstream.
+
+### General Changelog
+
+- Re-added default shader settings.
+- **Changed to the Official TACZ and added missing recipes.**
+- Added Sodium Hydroxide electrolyzer decomposition recipe.
+- Re-added default Complementary + Euphoria Patcher shader settings.
+- Removed Supplementaries pancake quest and hid item.
+- Updated splash text.
+
+## [2.0.7]
+
+This is primarily a bugfix patch to address a crash related to IO as well as fix issues introduced to the axes / tree feller interactions from the last two updates. Also updates various mods.
+
+### General Changelog
+
+- **Removed Angel Ring and Fireproof Ring KubeJS items.**
+- Fixed Lumberaxe tagging frfr.
+- Made Antimony Nugget edible.
+- Fixed Delightful Creators pasta dish integration.
+- **Added Calamari, Eggs, and Milk as Mob Crusher outputs.**
+- Added Fish Mob Crusher model.
+- **Added Batching Canning Machine.**
+
 ## [2.0.6]
 
 This is primarily a hotfix patch to address a crash related to the Create mod as well as fix issues introduced to the axes / tree feller interactions from last update.
