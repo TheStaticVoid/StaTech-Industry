@@ -11,6 +11,7 @@ This is primarily a hotfix patch to address a crash related to a Sodium/Iceberg 
 - Added Sodium Hydroxide electrolyzer decomposition recipe.
 - Re-added default Complementary + Euphoria Patcher shader settings.
 - Removed Supplementaries pancake quest and hid item.
+- Updated splash text.
 
 ## [2.0.7]
 
