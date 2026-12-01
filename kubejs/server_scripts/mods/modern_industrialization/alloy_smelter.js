@@ -77,4 +77,30 @@ ServerEvents.recipes((event) => {
         ],
         [{ amount: 2, item: cr('brass_ingot') }]
     );
+
+    // -- NETHERITE INGOT -- //
+    alloySmelter(
+        event,
+        st('netherite_ingot'),
+        4,
+        200,
+        [
+            {
+                type: 'neoforge:compound',
+                amount: 4,
+                children: [
+                    { item: mc('netherite_scrap') },
+                ],
+            },
+            {
+                type: 'neoforge:compound',
+                amount: 4,
+                children: [
+                    { tag: 'c:dusts/gold' },
+                    { tag: 'c:ingots/gold' },
+                ],
+            },
+        ],
+        [{ amount: 1, item: mc('netherite_ingot') }]
+    );
 });
