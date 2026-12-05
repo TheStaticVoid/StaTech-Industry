@@ -629,6 +629,8 @@ ServerEvents.tags('item', (event) => {
         'electrum',
         'invar',
         'enderium',
+        'enriched_netherite',
+        'netherite',
         'annealed_copper',
         'stainless_steel',
         'battery_alloy',
@@ -668,6 +670,8 @@ ServerEvents.tags('item', (event) => {
         'lithium_fluoride',
         'lithium_hydride',
         'lithium_tetrafluoroborate',
+        'enriched_netherite',
+        'netherite',
     ];
 
     const baseparts = [

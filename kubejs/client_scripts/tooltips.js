@@ -37,7 +37,6 @@ ItemEvents.modifyTooltips((event) => {
         kj('anomalous_space_circuit'),
         mi('supercomputer'),
         mi('telescope'),
-        /^modern_industrialization:.*(cobalt).*/,
     ];
 
     // -- LIST OF ALL CUSTOM FLUIDS -- //
@@ -121,7 +120,7 @@ ItemEvents.modifyTooltips((event) => {
         mi('matter_fabricator'),
         mt('bulk_canning_machine'),
         /^justhammers:*(steel|bronze).*/,
-        /^modern_industrialization:.*(calorite|tungstensteel|desh|moon_ice|ostrum|polytetrafluoroethylene|cobalt|zinc|dark_ashes|calcite|fluorite|acrylonitrile_butadiene_styrene|enderium|entro|sky_bronze|sky_steel|sapphire|peridot|ruby|boron_trioxide|kernite|lithium_hydride|lithium_tetrafluoroborate|lithium_fluoride).*/,
+        /^modern_industrialization:.*(calorite|tungstensteel|desh|moon_ice|ostrum|polytetrafluoroethylene|cobalt|enriched_netherite|zinc|dark_ashes|calcite|fluorite|acrylonitrile_butadiene_styrene|enderium|entro|sky_bronze|sky_steel|sapphire|peridot|ruby|boron_trioxide|kernite|lithium_hydride|lithium_tetrafluoroborate|lithium_fluoride).*/,
     ];
 
     // -- ADD TOOLTIP -- //

@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.8]
+
+TODO: Yap about some shit
+
+### General Changelog
+
+
 ## [2.0.7-hotfix]
 
 This is primarily a hotfix patch to address a crash related to a Sodium/Iceberg mod issue and fix a couple issues from merging some content from upstream.
