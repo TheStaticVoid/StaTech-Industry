@@ -1,17 +1,21 @@
 {
-    "type": "minecraft:crafting_shaped",
-    "category": "misc",
-    "key": {
-        "I": {
-            "tag": "c:rods/cobalt"
-        },
-        "P": {
-            "item": "modern_industrialization:cobalt_curved_plate"
-        }
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:rods/cobalt"
     },
-    "pattern": ["P", "P", "I"],
-    "result": {
-        "count": 4,
-        "id": "modern_industrialization:cobalt_blade"
+    "P": {
+      "item": "modern_industrialization:cobalt_curved_plate"
     }
+  },
+  "pattern": [
+    "P",
+    "P",
+    "I"
+  ],
+  "result": {
+    "count": 4,
+    "id": "modern_industrialization:cobalt_blade"
+  }
 }

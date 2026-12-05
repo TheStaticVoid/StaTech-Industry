@@ -41,7 +41,7 @@ MIMaterialEvents.addMaterials((event) => {
         (builder) => {
             builder
                 .hardness('very_hard')
-                .materialSet('metallic')
+                .materialSet('shiny')
                 .addParts(
                     'ingot',
                     'hot_ingot',
@@ -53,7 +53,9 @@ MIMaterialEvents.addMaterials((event) => {
                     'ring',
                     'plate',
                     'bolt'
-                );
+                )
+                .block('copper')
+                .defaultRecipes();
         }
     );
 
@@ -422,7 +424,8 @@ MIMaterialEvents.addMaterials((event) => {
             .addExternalPart('ingot', mc('netherite_ingot'))
             .addExternalPart('nugget', cd('netherite_nugget'))
             .addExternalPart('block', mc('netherite_block'))
-            .addExternalPart('dust', ei('netherite_dust'));
+            .addExternalPart('dust', ei('netherite_dust'))
+            .defaultRecipes();
     });
 });
 

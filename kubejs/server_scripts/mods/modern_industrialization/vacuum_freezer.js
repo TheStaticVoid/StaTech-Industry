@@ -73,14 +73,4 @@ ServerEvents.recipes((event) => {
         [{ amount: 1, item: kj('borosilicate_glass') }],
         [{ amount: 1000, fluid: mi('molten_borosilicate_glass') }]
     );
-
-    // -- NETHERITE INGOT -- //
-    vacuumFreezer(
-        event,
-        st('enriched_netherite_ingot'),
-        16,
-        200,
-        [{ amount: 1, item: mi('enriched_netherite_hot_ingot') }],
-        [{ amount: 1, item: mi('enriched_netherite_ingot') }]
-    );
 });
