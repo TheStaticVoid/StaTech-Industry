@@ -318,6 +318,22 @@ ServerEvents.recipes((event) => {
         ]
     );
 
+    // -- ACRYLONITRILE -- //
+    chemicalReactor(
+        event,
+        st('npk_fertilizer_alt'),
+        32,
+        200,
+        null,
+        null,
+        [
+            { amount: 1000, fluid: mi('ammonia') },
+            { amount: 1000, fluid: ei('phosphoric_acid') },
+            { amount: 1000, fluid: ei('potassium_hydroxide') },
+        ],
+        [{ amount: 3000, fluid: ei('npk_fertilizer') }]
+    );
+
     // -- ACRYLONITRILE BUTADIENE STYRENE -- //
     chemicalReactor(
         event,

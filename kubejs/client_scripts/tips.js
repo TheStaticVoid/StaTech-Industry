@@ -466,6 +466,11 @@ const tips = [
         tiptext:
             "Right clicking the ground with the Prospector Pick will scan the area around you for deposits. Useful if you're struggling to find surface samples or deep in a cave",
     },
+    {
+        id: 'transformers',
+        tiptext:
+            'Using a transformer directly on a machine raises how much energy that machine can receive, compared with feeding it through cables. For example, with an EV to HV transformer placed directly on an HV machine, the machine can take up to 196,608 EU instead of the 24,576 EU it would get from HV cables. This can reduce the resource cost of your energy infrastructure.',
+    },
 ];
 
 ClientEvents.generateAssets('after_mods', (event) => {

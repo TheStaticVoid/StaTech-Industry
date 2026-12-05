@@ -3,6 +3,8 @@
 	autoClimbLadder = false
 	#This option will disable step assist added by other mods.
 	disableStepAssist = false
+	#This option makes sprinting stop when the sprint key is released or sprinting is toggled off.
+	reactiveSprintKey = false
 
 [recipeBook]
 	#This option makes the recipe book not shift the inventory when opened. Works best with smaller GUI scales / bigger resolutions.
@@ -32,7 +34,7 @@
 	#Items that count as fireworks for the offhand-firework tweak options.
 	fireworkItems = ["minecraft:firework_rocket"]
 	#Blocks that should be protected in the prevent accidental mining tweak.
-	fragileBlocks = ["minecraft:medium_amethyst_bud", "minecraft:large_amethyst_bud", "minecraft:budding_amethyst", "minecraft:small_amethyst_bud"]
+	fragileBlocks = ["minecraft:medium_amethyst_bud", "minecraft:suspicious_sand", "minecraft:budding_amethyst", "minecraft:suspicious_gravel", "minecraft:small_amethyst_bud", "minecraft:large_amethyst_bud"]
 	#Additional items that count as food for the offhand-torch and -use tweak options.
 	foodItems = ["supplementaries:lunch_basket"]
 
@@ -95,5 +97,5 @@
 	noOffhandUseWithFood = false
 	#This prevents fireworks from being launched from your offhand if you are wearing an Elytra, unless you're flying.
 	noOffhandFireworksWithElytra = true
-	#This prevents sweet berries from being placed unless the player is holding shift or placing them on dirt or farmland.
-	berryPlacementRequiresShiftOrDirt = false
+	#This prevents sweet berries from being placed unless the player is holding shift.
+	berryPlacementRequiresShift = false

@@ -611,6 +611,7 @@ ServerEvents.tags('item', (event) => {
     // -- MI PARTS TAGGING -- //
     const MATERIALS = [
         'copper',
+        'beryllium',
         'iron',
         'steel',
         'bronze',
@@ -689,6 +690,7 @@ ServerEvents.tags('item', (event) => {
         '_plate',
         '_gear',
         '_rod',
+        '_wire',
         '_tiny_dust',
         '_dust',
         '_ingot',
