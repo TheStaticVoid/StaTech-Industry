@@ -82,16 +82,10 @@ ServerEvents.recipes((event) => {
     alloySmelter(
         event,
         st('netherite_ingot'),
-        4,
-        200,
+        8,
+        800,
         [
-            {
-                type: 'neoforge:compound',
-                amount: 4,
-                children: [
-                    { item: mc('netherite_scrap') },
-                ],
-            },
+            { item: mc('netherite_scrap'), amount: 4 },
             {
                 type: 'neoforge:compound',
                 amount: 4,

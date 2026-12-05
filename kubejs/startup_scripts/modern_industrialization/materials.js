@@ -419,8 +419,8 @@ MIMaterialEvents.addMaterials((event) => {
         builder
             .hardness('very_hard')
             .materialSet('dull')
-            .addParts('hot_ingot')
             .addExternalPart('ingot', mc('netherite_ingot'))
+            .addExternalPart('nugget', cd('netherite_nugget'))
             .addExternalPart('block', mc('netherite_block'))
             .addExternalPart('dust', ei('netherite_dust'));
     });

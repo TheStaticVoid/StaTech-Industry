@@ -267,14 +267,15 @@ ServerEvents.recipes((event) => {
         [{ amount: 1000, fluid: mi('molten_gold') }]
     );
 
-    // -- HOT NETHERITE INGOT -- //
+    // -- HOT ENRICHED NETHERITE INGOT -- //
+    // TODO: MAKE MORE EXPENSIVE
     blastFurnace(
         event,
         st('hot_enriched_netherite_ingot'),
-        32,
+        64,
         600,
         [
-            { amount: 4, item: mc('netherite_scrap') },
+            { amount: 4, item: mc('netherite_ingot') },
             { amount: 16, item: mi('silicon_dust') },
         ],
         [{ amount: 1, item: mi('enriched_netherite_hot_ingot') }],
