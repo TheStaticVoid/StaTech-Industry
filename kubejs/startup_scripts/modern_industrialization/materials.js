@@ -34,6 +34,29 @@ MIMaterialEvents.addMaterials((event) => {
             .defaultRecipes();
     });
 
+    event.createMaterial(
+        'Enriched Netherite',
+        'enriched_netherite',
+        0x31292a,
+        (builder) => {
+            builder
+                .hardness('very_hard')
+                .materialSet('metallic')
+                .addParts(
+                    'ingot',
+                    'hot_ingot',
+                    'nugget',
+                    'dust',
+                    'tiny_dust',
+                    'rod',
+                    'gear',
+                    'ring',
+                    'plate',
+                    'bolt'
+                );
+        }
+    );
+
     event.createMaterial('Desh', 'desh', 0xc77142, (builder) => {
         builder
             .materialSet('shiny')
@@ -396,8 +419,8 @@ MIMaterialEvents.addMaterials((event) => {
         builder
             .hardness('very_hard')
             .materialSet('dull')
-            .addParts('hot_ingot')
             .addExternalPart('ingot', mc('netherite_ingot'))
+            .addExternalPart('nugget', cd('netherite_nugget'))
             .addExternalPart('block', mc('netherite_block'))
             .addExternalPart('dust', ei('netherite_dust'));
     });

@@ -77,10 +77,10 @@ ServerEvents.recipes((event) => {
     // -- NETHERITE INGOT -- //
     vacuumFreezer(
         event,
-        st('netherite_ingot'),
+        st('enriched_netherite_ingot'),
         16,
         200,
-        [{ amount: 1, item: mi('netherite_hot_ingot') }],
-        [{ amount: 1, item: mc('netherite_ingot') }]
+        [{ amount: 1, item: mi('enriched_netherite_hot_ingot') }],
+        [{ amount: 1, item: mi('enriched_netherite_ingot') }]
     );
 });
