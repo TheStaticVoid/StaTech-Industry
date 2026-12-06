@@ -53,4 +53,15 @@ StartupEvents.registry('block', (event) => {
     createSample('Quartz');
     createSample('Redstone');
     createSample('Zinc');
+    createSample('Glacio Coal');
+    createSample('Glacio Iron');
+    createSample('Glacio Ice');
+    createSample('Mars Ice');
+    createSample('Mars Ostrum');
+    createSample('Mars Cobalt');
+    createSample('Moon Cheese');
+    createSample('Moon Desh');
+    createSample('Moon Ice');
+    createSample('Venus Calorite');
+    createSample('Venus Coal');
 });

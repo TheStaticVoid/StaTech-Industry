@@ -49,18 +49,6 @@ ItemEvents.modifyTooltips((event) => {
         'minecraft:ancient_debris',
     ];
 
-    const NON_NATURAL_ORES = [
-        '#c:ores/calorite',
-        '#c:ores/desh',
-        '#c:ores/moon_ice',
-        '#c:ores/ostrum',
-    ];
-    NON_NATURAL_ORES.forEach((id) => {
-        event.modify(id, (tooltip) => {
-            tooltip.add(Text.red('Does not generate naturally'));
-        });
-    });
-
     const NON_MODIFIED_ORES = [
         '#spectrum:ores',
         'spectrum:blackslag_coal_ore',
