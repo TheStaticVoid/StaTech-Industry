@@ -703,6 +703,10 @@ ServerEvents.tags('item', (event) => {
     // -- MILK TAG UNIFICATION -- //
     event.add('c:foods/milk', '#c:drinks/milk');
 
+    // -- CHEESE TAG UNIFICATION -- //
+    event.add(bc('foods/cheese_wedge'), ad('cheese'));
+    event.add('c:foods', ad('cheese'));
+
     // -- SYRUP TAG UNIFICATION -- //
     event.add(rd('syrup'), nm('maple_syrup_bottle'));
     event.remove(rd('syrup'), rd('syrup'));
