@@ -10,7 +10,7 @@ const PLAYER_PLACED = BooleanProperty.create('player_placed');
 
 StartupEvents.registry('block', (event) => {
     let createSample = (name) => {
-        let id = name.toLowerCase().replace(' ', '_');
+        let id = name.toLowerCase().replaceAll(' ', '_');
         event
             .create(id + '_ore_sample')
             .soundType('tuff')
