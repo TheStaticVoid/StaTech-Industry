@@ -55,6 +55,7 @@ StartupEvents.registry('block', (event) => {
     createSample('Zinc');
     createSample('Glacio Coal');
     createSample('Glacio Ice Shard');
+    createSample('Glacio Iron');
     createSample('Mars Ice Shard');
     createSample('Mars Ostrum');
     createSample('Mars Cobalt');

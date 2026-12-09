@@ -9,7 +9,9 @@ ItemEvents.modifyTooltips((event) => {
     const ORES_WITH_VEIN = [
         '#c:ores/iron',
         '#c:ores/bauxite',
+        '#c:ores/calorite',
         '#c:ores/copper',
+        '#c:ores/desh',
         '#c:ores/diamond',
         '#c:ores/emerald',
         '#c:ores/gold',
@@ -17,16 +19,26 @@ ItemEvents.modifyTooltips((event) => {
         '#c:ores/lead',
         '#c:ores/quartz',
         '#c:ores/nickel',
+        '#c:ores/ostrum',
         '#c:ores/platinum',
         '#c:ores/salt',
         '#c:ores/tin',
         '#c:ores/titanium',
         '#c:ores/uranium',
         '#c:ores/zinc',
+        'ad_astra:glacio_coal_ore',
+        'ad_astra:glacio_ice_shard_ore',
+        'ad_astra:glacio_iron_ore',
+        'ad_astra:mars_ice_shard_ore',
+        'ad_astra:moon_cheese_ore',
+        'ad_astra:moon_ice_shard_ore',
+        'ad_astra:venus_calorite_ore',
+        'ad_astra:venus_coal_ore',
         'minecraft:coal_ore',
         'minecraft:deepslate_coal_ore',
         'minecraft:redstone_ore',
         'minecraft:deepslate_redstone_ore',
+        'modern_industrialization:cobalt_ore'
     ];
     ORES_WITH_VEIN.forEach((id) => {
         event.modify(id, { shift: false }, (tooltip) =>
@@ -46,6 +58,12 @@ ItemEvents.modifyTooltips((event) => {
         '#c:ores/sapphire',
         '#c:ores/antimony',
         '#c:ores/kernite',
+        'ad_astra:glacio_copper_ore',
+        'ad_astra:glacio_lapis_ore',
+        'ad_astra:mars_diamond_ore',
+        'ad_astra:moon_iron_ore',
+        'ad_astra:venus_diamond_ore',
+        'ad_astra:venus_gold_ore',
         'minecraft:ancient_debris',
     ];
 
@@ -133,6 +151,47 @@ ItemEvents.modifyTooltips((event) => {
         '175',
         '200-300',
         'Coal (10%), Sapphire (10%), Fluorite (10%)'
+    );
+
+    // -- GLACIO COAL -- //
+    const REGULAR_COAL = ['ad_astra:glacio_coal_ore', 'minecraft:deepslate_coal_ore'];
+    REGULAR_COAL.forEach((id) => {
+        createStandardTooltip(
+            event,
+            id,
+            'Glacio Coal',
+            '-32',
+            '128',
+            'Glacio',
+            '80',
+            '1500-1800',
+        );
+    });
+
+    // -- GLACIO ICE SHARD -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:glacio_ice_shard_ore',
+        'Glacio Ice Shard',
+        '-64',
+        '256',
+        'Glacio',
+        '100',
+        '1600-2000',
+        'Lapis (30%)'
+    );
+
+    // -- GLACIO IRON -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:glacio_iron_ore',
+        'Glacio Iron',
+        '-32',
+        '64',
+        'Glacio',
+        '125',
+        '1100-1500',
+        'Copper (40%)'
     );
 
     // -- EMERALD -- //
@@ -235,6 +294,81 @@ ItemEvents.modifyTooltips((event) => {
         '150',
         '1300-1500',
         'Silver (30%)'
+    );
+
+    // -- MARS COBALT -- //
+    createStandardTooltip(
+        event,
+        'modern_industrialization:cobalt_ore',
+        'Mars Cobalt',
+        '-32',
+        '116',
+        'Mars',
+        '125',
+        '600-800',
+        'Iron (30%)'
+    );
+
+    // -- MARS ICE SHARD -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:mars_ice_shard_ore',
+        'Mars Ice Shard',
+        '-32',
+        '164',
+        'Mars',
+        '100',
+        '1200-1700',
+    );
+
+    // -- MARS OSTRUM -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:mars_ostrum_ore',
+        'Mars Ostrum',
+        '-64',
+        '64',
+        'Mars',
+        '150',
+        '200-600',
+        'Cobalt (20%), Diamond (10%)'
+    );
+
+    // -- MOON CHEESE -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:moon_cheese_ore',
+        'Moon Cheese',
+        '-64',
+        '164',
+        'Moon',
+        '100',
+        '600-1200',
+    );
+
+    // -- MOON DESH -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:moon_desh_ore',
+        'Moon Desh',
+        '-64',
+        '128',
+        'Moon',
+        '150',
+        '200-800',
+        'Iron (20%)'
+    );
+
+    // -- MOON ICE SHARD -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:moon_ice_shard_ore',
+        'Moon Ice Shard',
+        '-64',
+        '256',
+        'Moon',
+        '100',
+        '1000-1600',
     );
 
     // -- NETHER GOLD -- //
@@ -376,6 +510,32 @@ ItemEvents.modifyTooltips((event) => {
         '625',
         '250-500',
         'Iridium (10%)'
+    );
+
+    // -- VENUS CALORITE -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:venus_calorite_ore',
+        'Venus Calorite',
+        '-64',
+        '128',
+        'Venus',
+        '150',
+        '200-800',
+        'Gold (30%)'
+    );
+
+    // -- VENUS COAL -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:venus_coal_ore',
+        'Venus Coal',
+        '-64',
+        '256',
+        'Venus',
+        '100',
+        '600-1000',
+        'Diamond (20%)'
     );
 
     // -- ZINC -- //
