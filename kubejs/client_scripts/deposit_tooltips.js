@@ -154,8 +154,8 @@ ItemEvents.modifyTooltips((event) => {
     );
 
     // -- GLACIO COAL -- //
-    const REGULAR_COAL = ['ad_astra:glacio_coal_ore', 'minecraft:deepslate_coal_ore'];
-    REGULAR_COAL.forEach((id) => {
+    const GLACIO_COAL = ['ad_astra:glacio_coal_ore', 'minecraft:deepslate_coal_ore'];
+    GLACIO_COAL.forEach((id) => {
         createStandardTooltip(
             event,
             id,
