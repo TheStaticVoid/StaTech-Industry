@@ -90,6 +90,8 @@
 		fanciness = "FABULOUS"
 		#Makes flags render as sideways banner. Ignores many of the previously defined configs
 		render_as_banner = false
+		#Makes flags have no thickness
+		render_2d = false
 
 	[blocks.captured_mobs]
 		#A list of mobs that can be ticked on client side when inside jars. Mainly used for stuff that has particles. Can cause issues and side effects so use with care
@@ -122,16 +124,6 @@
 		# Range: 0.01 ~ 200.0
 		wobbling_period = 12.0
 
-	[blocks.pulley]
-		#How the topmost moving block of a continuous-mode pulley is clipped
-		#against the pulley body so it appears to disappear into / emerge from it.
-		# - OFF: no masking, the block may poke through the pulley
-		# - STENCIL: clean clip using stencil buffer (recommended)
-		# - DEPTH: simpler depth-buffer clip; can interact poorly with translucent
-		#   blocks (slime, glass, water) rendered after BE pass
-		#Allowed Values: OFF, STENCIL, DEPTH
-		mask_mode = "OFF"
-
 	[particles.turn_particle]
 		#An RGBA color
 		initial_color = "#002A77EA"
@@ -163,6 +155,14 @@
 	configs_button_opens_mod_list = true
 	#Outline the config button with a rainbow when hovered
 	configs_button_rainbow_outline = true
+
+	[general.configs_button_position]
+		# Default: -1
+		# Range: -1 ~ 10000
+		x = -1
+		# Default: -1
+		# Range: -1 ~ 10000
+		y = -1
 
 [tweaks]
 	#Adds an overlay to projectile weapons in gui displaying currently selected ammo

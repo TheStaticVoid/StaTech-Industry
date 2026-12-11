@@ -5327,7 +5327,7 @@
 				item: { count: 1, id: "spectrum:staff_of_remembrance" }
 				type: "item"
 			}]
-			x: 22.0d
+			x: 22.5d
 			y: 19.5d
 		}
 		{
@@ -6015,6 +6015,103 @@
 			}]
 			x: 29.5d
 			y: 3.0d
+		}
+		{
+			dependencies: ["25F7EDD7B90B3965"]
+			id: "70D7A997BD0356C0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0E23F25148D3FEF9"
+					table_id: 8875738191125079778L
+					type: "random"
+				}
+				{
+					id: "4BB46CFF71073C95"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "1C471DF343EBC65D"
+				item: { count: 1, id: "spectrum:tinting_station" }
+				type: "item"
+			}]
+			x: 40.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EC96FFC0B0DD833"]
+			id: "1A73D982C6D1F1F1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "60D2B949A29FF017"
+					table_id: 8875738191125079778L
+					type: "random"
+				}
+				{
+					id: "2916501574CE1B89"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "05F0D588F8534E97"
+				item: { count: 1, id: "spectrum:twill" }
+				type: "item"
+			}]
+			x: 35.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["12F64C130FB487FB"]
+			id: "56043492CDDC8B73"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0EC17766B5239D28"
+					table_id: 8875738191125079778L
+					type: "random"
+				}
+				{
+					id: "75FC3F664AE7706D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "5321F15FC5EF01AE"
+				item: { count: 1, id: "spectrum:vantaclast" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["24826CBC15A24538"]
+			id: "3BB97D93127ECBCF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "288EEEDF57FDE13B"
+					table_id: 8316921920362390341L
+					type: "random"
+				}
+				{
+					id: "2889FC93F3EB77BD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "78F93CA4A6C0E51E"
+				item: { count: 1, id: "spectrum:daydreamer" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 19.5d
 		}
 	]
 }

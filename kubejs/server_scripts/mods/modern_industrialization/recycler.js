@@ -3,21 +3,6 @@
 // STATECH INDUSTRY 2
 // -----------------------------------------
 
-ServerEvents.tags('item', (event) => {
-    // -- ARTIFACT TAGGING -- //
-    const recycleableArtifacts = Ingredient.of('#artifacts:artifacts')
-        .except([
-            ar('charm_of_shrinking'),
-            ar('everlasting_beef'),
-            ar('eternal_steak'),
-        ])
-        .getStacks()
-        .toArray();
-    recycleableArtifacts.forEach((artifact) => {
-        event.add('kubejs:artifacts/recyclable', `${artifact.id}`);
-    });
-});
-
 ServerEvents.recipes((event) => {
     // -- MOD NAMESPACE UTILITY FUNCTIONS -- //
     let st = (id) => `statech:modern_industrialization/recycler/${id}`;
@@ -66,6 +51,19 @@ ServerEvents.recipes((event) => {
 ServerEvents.tags('item', (event) => {
     // -- MOD NAMESPACE UTILITY FUNCTIONS -- //
     let st = (id) => `statech:scrappable/${id}`;
+
+    // -- ARTIFACT TAGGING -- //
+    const recycleableArtifacts = Ingredient.of('#artifacts:artifacts')
+        .except([
+            ar('charm_of_shrinking'),
+            ar('everlasting_beef'),
+            ar('eternal_steak'),
+        ])
+        .getStacks()
+        .toArray();
+    recycleableArtifacts.forEach((artifact) => {
+        event.add('kubejs:artifacts/recyclable', `${artifact.id}`);
+    });
 
     let LOW_TIER_SCRAP = [
         /^chisel:.*(planks|concrete|bricks|wool|stone).*/,
