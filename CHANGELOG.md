@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.8]
+
+Small patch to update mods and fix the artifacts recycling. Added back the Angel Ring MI recipe.
+
+### General Changelog
+
+- Updated default shader settings to remove duplicate sun and moon.
+- **Fixed Artifact Recycling tag load order KubeJS weirdness non-deterministically breaking tag recycling.**
+- **Added back missing Angel Ring MI recipe, removed by accident.**
+
 ## [2.0.7-hotfix]
 
 This is primarily a hotfix patch to address a crash related to a Sodium/Iceberg mod issue and fix a couple issues from merging some content from upstream.

@@ -7,6 +7,17 @@ ServerEvents.recipes((event) => {
     // -- MOD NAMESPACE UTILITY FUNCTIONS -- //
     let st = (id) => `statech:${id}`;
 
+    // -- ANGEL RING -- //
+    event
+        .shaped(cm('angel_ring'), ['FGF', 'TRT', 'CTC'], {
+            F: mc('feather'),
+            R: mi('gold_ring'),
+            T: '#c:storage_blocks/titanium',
+            C: mi('digital_circuit'),
+            G: mi('gravichestplate'),
+        })
+        .id(st('angel_ring'));
+
     // -- GLOWING PILLARS -- //
     event
         .shaped('6x ' + kj('glowing_steel_pillar'), ['SDS', 'SGS', 'SDS'], {
