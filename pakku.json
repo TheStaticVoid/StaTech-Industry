@@ -63,7 +63,8 @@
       "side": "CLIENT"
     },
     "drippy-loading-screen": {
-      "side": "CLIENT"
+      "side": "CLIENT",
+      "update_strategy": "NONE"
     },
     "default-options": {
       "side": "CLIENT"
@@ -164,6 +165,9 @@
     },
     "sodium": {
       "side": "CLIENT"
+    },
+    "spectral_decorations": {
+      "update_strategy": "NONE"
     },
     "spectrum": {
       "update_strategy": "NONE"
