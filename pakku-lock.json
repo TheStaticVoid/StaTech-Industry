@@ -624,7 +624,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "ae2wtlib-19.5.1.jar",
+                    "file_name": "ae2wtlib-19.6.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -632,18 +632,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8450/398/ae2wtlib-19.5.1.jar",
-                    "id": "8450398",
+                    "url": "https://edge.forgecdn.net/files/10240/594/ae2wtlib-19.6.0.jar",
+                    "id": "10240594",
                     "parent_id": "459929",
                     "hashes": {
-                        "sha1": "b1bee01393b15f1eb0f46d58862ef99234e1d337",
-                        "md5": "f1111868ef2315fcbcc1053f3ea397de"
+                        "sha1": "e5344375bea6de88d12e3e1ccb0318697f1b73c5",
+                        "md5": "7a6428164de1908e216d0823eb3c6dd9"
                     },
                     "required_dependencies": [
                         "223794"
                     ],
-                    "size": 252091,
-                    "date_published": "2026-07-17T10:08:10.203Z"
+                    "size": 254260,
+                    "date_published": "2026-12-12T08:14:09.350Z"
                 }
             ]
         },
@@ -3749,39 +3749,30 @@
             ]
         },
         {
-            "pakku_id": "JMnJvkxMtBAinuFT",
+            "pakku_id": "MhwtFlmEmGcMw00U",
             "type": "MOD",
             "slug": {
-                "curseforge": "entityculling"
+                "github": "tr7zw/EntityCulling"
             },
             "name": {
-                "curseforge": "Entity Culling Fabric/Forge"
+                "github": "EntityCulling"
             },
             "id": {
-                "curseforge": "448233"
+                "github": "340109911"
             },
-            "redistributable": false,
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
+                    "type": "github",
+                    "file_name": "entityculling-neoforge-1.12.3-mc26.4.jar",
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1014/4400/entityculling-neoforge-1.12.3-mc1.21.1.jar",
-                    "id": "10144400",
-                    "parent_id": "448233",
+                    "url": "https://github.com/tr7zw/EntityCulling/releases/download/1.12.3/entityculling-neoforge-1.12.3-mc26.4.jar",
+                    "id": "852035568",
+                    "parent_id": "340109911",
                     "hashes": {
-                        "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
-                        "md5": "823b3b86e43688f8627fa8c090f7a0e5"
+                        "sha256": "8a1d3642d4e1cc03becf212c2a2ff40deaa229930a879c5053a724165fdbc3e3"
                     },
-                    "required_dependencies": [],
-                    "size": 1526850,
-                    "date_published": "2026-12-08T19:50:05.707Z"
+                    "size": 1515639,
+                    "date_published": "2026-12-08T19:21:45Z"
                 }
             ]
         },
@@ -7435,7 +7426,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "moonlight-1.21.1-3.9.4-neoforge.jar",
+                    "file_name": "moonlight-1.21.1-3.9.5-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -7443,16 +7434,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10183/502/moonlight-1.21.1-3.9.4-neoforge.jar",
-                    "id": "10183502",
+                    "url": "https://edge.forgecdn.net/files/10240/281/moonlight-1.21.1-3.9.5-neoforge.jar",
+                    "id": "10240281",
                     "parent_id": "499980",
                     "hashes": {
-                        "sha1": "8766052578f0159305a8e99b88c2d2c888d2333d",
-                        "md5": "f80accc5d4571063b79812ba9ffffab9"
+                        "sha1": "d9162d7b1f102188a253c91a38ad30395fe364ff",
+                        "md5": "8aae099bd4317cccbdcf880b53343404"
                     },
                     "required_dependencies": [],
-                    "size": 2394277,
-                    "date_published": "2026-12-10T06:19:15.073Z"
+                    "size": 2394414,
+                    "date_published": "2026-12-12T07:45:48.667Z"
                 }
             ]
         },
@@ -7769,44 +7760,6 @@
             ]
         },
         {
-            "pakku_id": "YePXFHU9po3bKHSA",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "not-enough-animations"
-            },
-            "name": {
-                "curseforge": "Not Enough Animations"
-            },
-            "id": {
-                "curseforge": "433760"
-            },
-            "redistributable": false,
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1015/8121/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
-                    "id": "10158121",
-                    "parent_id": "433760",
-                    "hashes": {
-                        "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
-                        "md5": "341412ce03a20e4d732c810ddab229d4"
-                    },
-                    "required_dependencies": [],
-                    "size": 1870785,
-                    "date_published": "2026-12-09T08:11:18.760Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "BZlaGEgM00W3Yt2b",
             "pakku_links": [
                 "AjYKRRphpjTNFZvW"
@@ -7845,6 +7798,34 @@
                     ],
                     "size": 50018,
                     "date_published": "2026-12-07T18:09:32.247Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "QZC9uyXtToXV1SDo",
+            "type": "MOD",
+            "slug": {
+                "github": "tr7zw/NotEnoughAnimations"
+            },
+            "name": {
+                "github": "NotEnoughAnimations"
+            },
+            "id": {
+                "github": "326737238"
+            },
+            "files": [
+                {
+                    "type": "github",
+                    "file_name": "notenoughanimations-neoforge-1.12.8-mc26.4.jar",
+                    "release_type": "release",
+                    "url": "https://github.com/tr7zw/NotEnoughAnimations/releases/download/1.12.8/notenoughanimations-neoforge-1.12.8-mc26.4.jar",
+                    "id": "854403899",
+                    "parent_id": "326737238",
+                    "hashes": {
+                        "sha256": "d1e12cbfab4d20557aa00bd0099af1d046af71dbd232f2638d3dd94a6c1c745c"
+                    },
+                    "size": 1859336,
+                    "date_published": "2026-12-08T21:23:03Z"
                 }
             ]
         },
@@ -8041,40 +8022,30 @@
             ]
         },
         {
-            "pakku_id": "mgvxL7CToNUA6xO3",
+            "pakku_id": "l3BAsq9TNgEGFajm",
             "type": "MOD",
-            "side": "CLIENT",
             "slug": {
-                "curseforge": "paperdoll"
+                "github": "tr7zw/PaperDoll"
             },
             "name": {
-                "curseforge": "PaperDoll"
+                "github": "PaperDoll"
             },
             "id": {
-                "curseforge": "537079"
+                "github": "418892494"
             },
-            "redistributable": false,
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "paperdoll-neoforge-1.5.3-mc1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
+                    "type": "github",
+                    "file_name": "paperdoll-neoforge-1.5.3-mc1.21.5.jar",
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8916/246/paperdoll-neoforge-1.5.3-mc1.21.1.jar",
-                    "id": "8916246",
-                    "parent_id": "537079",
+                    "url": "https://github.com/tr7zw/PaperDoll/releases/download/1.5.3/paperdoll-neoforge-1.5.3-mc1.21.5.jar",
+                    "id": "573728948",
+                    "parent_id": "418892494",
                     "hashes": {
-                        "sha1": "f9a000e4c1a729a55de6aa5f3a3cfd6220e43957",
-                        "md5": "ad30cdbfb7dbd390acfbc672c1650695"
+                        "sha256": "6f62832452602d11875d70827d80a4daae857d1b44e1613cc5f8655df3be5cc2"
                     },
-                    "required_dependencies": [],
-                    "size": 1516931,
-                    "date_published": "2026-09-19T00:15:07.703Z"
+                    "size": 1517149,
+                    "date_published": "2026-09-18T23:49:25Z"
                 }
             ]
         },
@@ -8384,6 +8355,7 @@
                 "jKaWxz0JqonIPgGs"
             ],
             "type": "MOD",
+            "side": "CLIENT",
             "slug": {
                 "curseforge": "reeses-sodium-options"
             },
@@ -10782,40 +10754,31 @@
             ]
         },
         {
-            "pakku_id": "CUw9oeAGNyNsPk90",
+            "pakku_id": "BM5BJTZZAqL8DwnK",
             "type": "MOD",
             "side": "CLIENT",
             "slug": {
-                "curseforge": "waveycapes"
+                "github": "tr7zw/WaveyCapes"
             },
             "name": {
-                "curseforge": "Wavey Capes"
+                "github": "WaveyCapes"
             },
             "id": {
-                "curseforge": "521594"
+                "github": "400873641"
             },
-            "redistributable": false,
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "waveycapes-neoforge-1.11.3-mc1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
+                    "type": "github",
+                    "file_name": "waveycapes-neoforge-1.11.3-mc26.3.jar",
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9229/094/waveycapes-neoforge-1.11.3-mc1.21.1.jar",
-                    "id": "9229094",
-                    "parent_id": "521594",
+                    "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc26.3.jar",
+                    "id": "651336619",
+                    "parent_id": "400873641",
                     "hashes": {
-                        "sha1": "74cc771afb94cb14009f51a6d172f8620bcbf591",
-                        "md5": "5f7701aaf7376b3c7768cb5fa463426e"
+                        "sha256": "ffc37269f66ca7023b9d5434d0d6f7581354967266d734a5a121d6a54ce843a0"
                     },
-                    "required_dependencies": [],
-                    "size": 1773645,
-                    "date_published": "2026-10-17T19:08:50.697Z"
+                    "size": 1754974,
+                    "date_published": "2026-10-17T18:42:20Z"
                 }
             ]
         },
