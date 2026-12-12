@@ -1,5 +1,5 @@
 {
-    "target": "curseforge",
+    "target": "multiplatform",
     "mc_versions": [
         "1.21.1"
     ],
@@ -3704,16 +3704,20 @@
             ]
         },
         {
-            "pakku_id": "sGY5j3bHclPb2FdY",
+            "pakku_id": "gt6ikRqAJ8prW42O",
             "type": "MOD",
+            "side": "CLIENT",
             "slug": {
-                "curseforge": "entityculling"
+                "curseforge": "entityculling",
+                "modrinth": "entityculling"
             },
             "name": {
-                "curseforge": "Entity Culling Fabric/Forge"
+                "curseforge": "Entity Culling Fabric/Forge",
+                "modrinth": "Entity Culling"
             },
             "id": {
-                "curseforge": "448233"
+                "curseforge": "448233",
+                "modrinth": "NNAgCjsB"
             },
             "redistributable": false,
             "files": [
@@ -3737,6 +3741,27 @@
                     "required_dependencies": [],
                     "size": 1526850,
                     "date_published": "2026-12-08T19:50:05.707Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                    "id": "pp9lpd91",
+                    "parent_id": "NNAgCjsB",
+                    "hashes": {
+                        "sha512": "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f",
+                        "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604"
+                    },
+                    "required_dependencies": [],
+                    "size": 1526850,
+                    "date_published": "2026-12-08T19:50:07.099046Z"
                 }
             ]
         },
@@ -7688,17 +7713,20 @@
             ]
         },
         {
-            "pakku_id": "YePXFHU9po3bKHSA",
+            "pakku_id": "Szy2aUqr2qfBSVnd",
             "type": "MOD",
             "side": "CLIENT",
             "slug": {
-                "curseforge": "not-enough-animations"
+                "curseforge": "not-enough-animations",
+                "modrinth": "not-enough-animations"
             },
             "name": {
-                "curseforge": "Not Enough Animations"
+                "curseforge": "Not Enough Animations",
+                "modrinth": "Not Enough Animations"
             },
             "id": {
-                "curseforge": "433760"
+                "curseforge": "433760",
+                "modrinth": "MPCX6s5C"
             },
             "redistributable": false,
             "files": [
@@ -7722,6 +7750,27 @@
                     "required_dependencies": [],
                     "size": 1870785,
                     "date_published": "2026-12-09T08:11:18.760Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+                    "id": "wu7rqD9A",
+                    "parent_id": "MPCX6s5C",
+                    "hashes": {
+                        "sha512": "09b2e54c9b00a96ea9a781e74062209bc000651f3463a6a139e66f7400cb6ffa28d9c64c4e991f7cc89418adfbcfe4cf6d9c1d76f7efae5d1d84328a8405cb5d",
+                        "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428"
+                    },
+                    "required_dependencies": [],
+                    "size": 1870785,
+                    "date_published": "2026-12-09T08:11:20.250403Z"
                 }
             ]
         },
@@ -7960,17 +8009,20 @@
             ]
         },
         {
-            "pakku_id": "mgvxL7CToNUA6xO3",
+            "pakku_id": "YzFuAT3MUvMLcDbi",
             "type": "MOD",
             "side": "CLIENT",
             "slug": {
-                "curseforge": "paperdoll"
+                "curseforge": "paperdoll",
+                "modrinth": "paperdoll"
             },
             "name": {
-                "curseforge": "PaperDoll"
+                "curseforge": "PaperDoll",
+                "modrinth": "Paper Doll"
             },
             "id": {
-                "curseforge": "537079"
+                "curseforge": "537079",
+                "modrinth": "edwFXb9k"
             },
             "redistributable": false,
             "files": [
@@ -7994,6 +8046,27 @@
                     "required_dependencies": [],
                     "size": 1516931,
                     "date_published": "2026-09-19T00:15:07.703Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "paperdoll-neoforge-1.5.3-mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/edwFXb9k/versions/vySxPJue/paperdoll-neoforge-1.5.3-mc1.21.1.jar",
+                    "id": "vySxPJue",
+                    "parent_id": "edwFXb9k",
+                    "hashes": {
+                        "sha512": "7491173dd6664528e827d1caef4734cf4cef48c791c498aeabebe605bba871ed80e6d7f9cdcac7beb71031dd0326fe08a905e2d79789b18cba7fcff08865b465",
+                        "sha1": "f9a000e4c1a729a55de6aa5f3a3cfd6220e43957"
+                    },
+                    "required_dependencies": [],
+                    "size": 1516931,
+                    "date_published": "2026-09-19T00:15:08.470073Z"
                 }
             ]
         },
@@ -10659,17 +10732,20 @@
             ]
         },
         {
-            "pakku_id": "CUw9oeAGNyNsPk90",
+            "pakku_id": "FfYEFsUaZCdmZPcn",
             "type": "MOD",
             "side": "CLIENT",
             "slug": {
-                "curseforge": "waveycapes"
+                "curseforge": "waveycapes",
+                "modrinth": "wavey-capes"
             },
             "name": {
-                "curseforge": "Wavey Capes"
+                "curseforge": "Wavey Capes",
+                "modrinth": "Wavey Capes"
             },
             "id": {
-                "curseforge": "521594"
+                "curseforge": "521594",
+                "modrinth": "kYuIpRLv"
             },
             "redistributable": false,
             "files": [
@@ -10693,6 +10769,27 @@
                     "required_dependencies": [],
                     "size": 1773645,
                     "date_published": "2026-10-17T19:08:50.697Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/A5I6bbOi/waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+                    "id": "A5I6bbOi",
+                    "parent_id": "kYuIpRLv",
+                    "hashes": {
+                        "sha512": "42a285e1cbf0e4b04d29d31a65963c71b10947980cab2f8c6463d77714ddf14a0e9b8220b450bbd0a916fe73f647ffd0d43e7a6b548d81652dea3eb681bba6da",
+                        "sha1": "74cc771afb94cb14009f51a6d172f8620bcbf591"
+                    },
+                    "required_dependencies": [],
+                    "size": 1773645,
+                    "date_published": "2026-10-17T19:08:51.296937Z"
                 }
             ]
         },
