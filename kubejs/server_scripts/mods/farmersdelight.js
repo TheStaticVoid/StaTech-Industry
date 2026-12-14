@@ -658,6 +658,21 @@ ServerEvents.recipes((event) => {
             },
         ]
     );
+
+    // -------------------- //
+    // ----- SMELTING ----- //
+    // -------------------- //
+
+    // -- LOGS -> ASH -- //
+    event
+        .blasting(su('ash'), '#minecraft:logs', 0.35, 200)
+        .id(st('ash_from_logs'));
+
+    // -- RICE -> ASH -- //
+    event
+        .blasting('2x ' + su('ash'), fd('rice_panicle'), 0.35, 200)
+        .id(st('ash_from_rice'));
+
     // ------------------- //
     // ----- SMOKING ----- //
     // ------------------- //
