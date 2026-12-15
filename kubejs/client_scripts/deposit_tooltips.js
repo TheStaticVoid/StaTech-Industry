@@ -32,13 +32,12 @@ ItemEvents.modifyTooltips((event) => {
         'ad_astra:mars_ice_shard_ore',
         'ad_astra:moon_cheese_ore',
         'ad_astra:moon_ice_shard_ore',
-        'ad_astra:venus_calorite_ore',
         'ad_astra:venus_coal_ore',
         'minecraft:coal_ore',
         'minecraft:deepslate_coal_ore',
         'minecraft:redstone_ore',
         'minecraft:deepslate_redstone_ore',
-        'modern_industrialization:cobalt_ore'
+        'modern_industrialization:cobalt_ore',
     ];
     ORES_WITH_VEIN.forEach((id) => {
         event.modify(id, { shift: false }, (tooltip) =>
@@ -119,42 +118,57 @@ ItemEvents.modifyTooltips((event) => {
     });
 
     // -- COPPER -- //
-    createStandardTooltip(
-        event,
-        '#c:ores/copper',
-        'Copper',
-        '-16',
-        '108',
-        'Overworld',
-        '110',
-        '1200-1600'
-    );
+    const REGULAR_COPPER = [
+        'minecraft:copper_ore',
+        'minecraft:deepslate_copper_ore',
+    ];
+    REGULAR_COPPER.forEach((id) => {
+        createStandardTooltip(
+            event,
+            id,
+            'Copper',
+            '-16',
+            '108',
+            'Overworld',
+            '110',
+            '1200-1600'
+        );
+    });
 
     // -- DIAMOND -- //
-    createStandardTooltip(
-        event,
-        '#c:ores/diamond',
-        'Diamond',
-        '-64',
-        '-16',
-        'Overworld',
-        '250',
-        '200-300',
-        'Coal (10%), Sapphire (10%), Fluorite (10%)'
-    );
-    createBonusDepositTooltip(
-        event,
-        '#c:ores/diamond',
-        '-16',
-        '16',
-        'Taiga',
-        '175',
-        '200-300',
-        'Coal (10%), Sapphire (10%), Fluorite (10%)'
-    );
+    const REGULAR_DIAMOND = [
+        'minecraft:diamond_ore',
+        'minecraft:deepslate_diamond_ore',
+    ];
+    REGULAR_DIAMOND.forEach((id) => {
+        createStandardTooltip(
+            event,
+            id,
+            'Diamond',
+            '-64',
+            '-16',
+            'Overworld',
+            '250',
+            '200-300',
+            'Coal (10%), Sapphire (10%), Fluorite (10%)'
+        );
+        createBonusDepositTooltip(
+            event,
+            id,
+            '-16',
+            '16',
+            'Taiga',
+            '175',
+            '200-300',
+            'Coal (10%), Sapphire (10%), Fluorite (10%)'
+        );
+    });
 
     // -- GLACIO COAL -- //
-    const GLACIO_COAL = ['ad_astra:glacio_coal_ore', 'minecraft:deepslate_coal_ore'];
+    const GLACIO_COAL = [
+        'ad_astra:glacio_coal_ore',
+        'minecraft:deepslate_coal_ore',
+    ];
     GLACIO_COAL.forEach((id) => {
         createStandardTooltip(
             event,
@@ -164,7 +178,7 @@ ItemEvents.modifyTooltips((event) => {
             '128',
             'Glacio',
             '80',
-            '1500-1800',
+            '1500-1800'
         );
     });
 
@@ -178,7 +192,7 @@ ItemEvents.modifyTooltips((event) => {
         'Glacio',
         '100',
         '1600-2000',
-        'Lapis (30%)'
+        'Glacio Lapis (30%)'
     );
 
     // -- GLACIO IRON -- //
@@ -191,7 +205,7 @@ ItemEvents.modifyTooltips((event) => {
         'Glacio',
         '125',
         '1100-1500',
-        'Copper (40%)'
+        'Glacio Copper (40%)'
     );
 
     // -- EMERALD -- //
@@ -236,52 +250,61 @@ ItemEvents.modifyTooltips((event) => {
     });
 
     // -- IRON -- //
-    createStandardTooltip(
-        event,
-        '#c:ores/iron',
-        'Iron',
-        '16',
-        '96',
-        'Overworld',
-        '125',
-        '1100-1500',
-        'Nickel (20%)'
-    );
+    const REGULAR_IRON = ['minecraft:iron_ore', 'minecraft:deepslate_iron_ore'];
+    REGULAR_IRON.forEach((id) => {
+        createStandardTooltip(
+            event,
+            id,
+            'Iron',
+            '16',
+            '96',
+            'Overworld',
+            '125',
+            '1100-1500',
+            'Nickel (20%)'
+        );
 
-    createBonusDepositTooltip(
-        event,
-        '#c:ores/iron',
-        '108',
-        '256',
-        'Mountain',
-        '25',
-        '900-1300',
-        'Nickel (20%)'
-    );
+        createBonusDepositTooltip(
+            event,
+            id,
+            '108',
+            '256',
+            'Mountain',
+            '25',
+            '900-1300',
+            'Nickel (20%)'
+        );
+    });
 
     // -- LAPIS -- //
-    createStandardTooltip(
-        event,
-        '#c:ores/lapis',
-        'Lapis',
-        '-64',
-        '8',
-        'Overworld',
-        '200',
-        '400-600',
-        'Ruby (10%), Sapphire (10%), Perdiot (10%), Fluorite (10%)'
-    );
+    const REGULAR_LAPIS = [
+        'minecraft:lapis_ore',
+        'minecraft:deepslate_lapis_ore',
+    ];
+    REGULAR_LAPIS.forEach((id) => {
+        createStandardTooltip(
+            event,
+            id,
+            'Lapis',
+            '-64',
+            '8',
+            'Overworld',
+            '200',
+            '400-600',
+            'Ruby (10%), Sapphire (10%), Perdiot (10%), Fluorite (10%)'
+        );
 
-    createBonusDepositTooltip(
-        event,
-        '#c:ores/lapis',
-        '-16',
-        '16',
-        'Taiga',
-        '100',
-        '400-600',
-        'Ruby (10%), Sapphire (10%), Perdiot (10%), Fluorite (10%)'
-    );
+        createBonusDepositTooltip(
+            event,
+            id,
+            '-16',
+            '16',
+            'Taiga',
+            '100',
+            '400-600',
+            'Ruby (10%), Sapphire (10%), Perdiot (10%), Fluorite (10%)'
+        );
+    });
 
     // -- LEAD -- //
     createStandardTooltip(
@@ -306,7 +329,7 @@ ItemEvents.modifyTooltips((event) => {
         'Mars',
         '125',
         '600-800',
-        'Iron (30%)'
+        'Mars Iron (30%)'
     );
 
     // -- MARS ICE SHARD -- //
@@ -318,7 +341,7 @@ ItemEvents.modifyTooltips((event) => {
         '164',
         'Mars',
         '100',
-        '1200-1700',
+        '1200-1700'
     );
 
     // -- MARS OSTRUM -- //
@@ -331,7 +354,19 @@ ItemEvents.modifyTooltips((event) => {
         'Mars',
         '150',
         '200-600',
-        'Cobalt (20%), Diamond (10%)'
+        'Mars Cobalt (20%), Mars Diamond (10%)'
+    );
+
+    // -- MERCURY IRON -- //
+    createStandardTooltip(
+        event,
+        'ad_astra:mercury_iron_ore',
+        'Mercury Iron',
+        '-32',
+        '64',
+        'Mercury',
+        '125',
+        '1100-1500'
     );
 
     // -- MOON CHEESE -- //
@@ -343,7 +378,7 @@ ItemEvents.modifyTooltips((event) => {
         '164',
         'Moon',
         '100',
-        '600-1200',
+        '600-1200'
     );
 
     // -- MOON DESH -- //
@@ -356,7 +391,7 @@ ItemEvents.modifyTooltips((event) => {
         'Moon',
         '150',
         '200-800',
-        'Iron (20%)'
+        'Moon Iron (20%)'
     );
 
     // -- MOON ICE SHARD -- //
@@ -368,7 +403,7 @@ ItemEvents.modifyTooltips((event) => {
         '256',
         'Moon',
         '100',
-        '1000-1600',
+        '1000-1600'
     );
 
     // -- NETHER GOLD -- //
@@ -522,7 +557,7 @@ ItemEvents.modifyTooltips((event) => {
         'Venus',
         '150',
         '200-800',
-        'Gold (30%)'
+        'Venus Gold (30%)'
     );
 
     // -- VENUS COAL -- //
@@ -535,7 +570,7 @@ ItemEvents.modifyTooltips((event) => {
         'Venus',
         '100',
         '600-1000',
-        'Diamond (20%)'
+        'Venus Diamond (20%)'
     );
 
     // -- ZINC -- //
@@ -569,6 +604,16 @@ ItemEvents.modifyTooltips((event) => {
         'Lapis',
     ]);
 
+    // -- GLACIO COPPER -- //
+    createPartOfTooltip(event, 'ad_astra:glacio_copper_ore', 'Glacio Copper', [
+        'Glacio Iron',
+    ]);
+
+    // -- GLACIO LAPIS -- //
+    createPartOfTooltip(event, 'ad_astra:glacio_lapis_ore', 'Glacio Lapis', [
+        'Glacio Ice Shard',
+    ]);
+
     // -- IRIDIUM -- //
     createPartOfTooltip(event, '#c:ores/iridium', 'Iridium', [
         'Platinum',
@@ -581,6 +626,21 @@ ItemEvents.modifyTooltips((event) => {
     // -- LIGNITE COAL -- //
     createPartOfTooltip(event, '#c:ores/lignite_coal', 'Lignite Coal', [
         'Coal',
+    ]);
+
+    // -- MARS DIAMOND -- //
+    createPartOfTooltip(event, 'ad_astra:mars_diamond_ore', 'Mars Diamond', [
+        'Mars Ostrum',
+    ]);
+
+    // -- MARS IRON -- //
+    createPartOfTooltip(event, 'ad_astra:mars_iron_ore', 'Mars Iron', [
+        'Mars Cobalt',
+    ]);
+
+    // -- MOON IRON -- //
+    createPartOfTooltip(event, 'ad_astra:moon_iron_ore', 'Moon Iron', [
+        'Moon Desh',
     ]);
 
     // -- MONAZITE -- //
@@ -609,6 +669,16 @@ ItemEvents.modifyTooltips((event) => {
 
     // -- TUNGSTEN -- //
     createPartOfTooltip(event, '#c:ores/tungsten', 'Tungsten', ['Titanium']);
+
+    // -- VENUS DIAMOND -- //
+    createPartOfTooltip(event, 'ad_astra:venus_diamond_ore', 'Venus Diamond', [
+        'Venus Coal',
+    ]);
+
+    // -- VENUS GOLD -- //
+    createPartOfTooltip(event, 'ad_astra:venus_gold_ore', 'Venus Gold', [
+        'Venus Calorite',
+    ]);
 });
 
 let createStandardTooltip = (

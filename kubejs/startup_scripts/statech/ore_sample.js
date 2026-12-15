@@ -59,6 +59,7 @@ StartupEvents.registry('block', (event) => {
     createSample('Mars Ice Shard');
     createSample('Mars Ostrum');
     createSample('Mars Cobalt');
+    createSample('Mercury Iron');
     createSample('Moon Cheese');
     createSample('Moon Desh');
     createSample('Moon Ice Shard');

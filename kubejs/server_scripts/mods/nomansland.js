@@ -4,32 +4,12 @@
 // -----------------------------------------
 
 ServerEvents.tags('block', (event) => {
-    event.add('c:buds', [
-        nm('small_quartzite_bud'),
-        nm('medium_quartzite_bud'),
-        nm('large_quartzite_bud'),
-    ]);
-
     event.add('c:budding_blocks', nm('budding_quartzite'));
-
-    event.add('c:clusters', nm('quartzite_cluster'));
-
     event.add('ae2:growth_acceleratable', nm('budding_quartzite'));
 });
 
 ServerEvents.tags('item', (event) => {
-    event.add('c:buds', [
-        nm('small_quartzite_bud'),
-        nm('medium_quartzite_bud'),
-        nm('large_quartzite_bud'),
-    ]);
-
-    event.add('c:budding_blocks', nm('budding_quartzite'));
-
-    event.add('c:clusters', nm('quartzite_cluster'));
-
     event.add('c:mushrooms', nm('shelf_mushroom'));
-
     event.add(nm('edible_mushrooms'), '#c:mushrooms');
 });
 
