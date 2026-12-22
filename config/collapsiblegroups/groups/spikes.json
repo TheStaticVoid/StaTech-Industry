@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "spikes",
+  "name": {
+    "translate": "collapsible_groups.group.spikes",
+    "fallback": "Spikes"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spikyspikes:wooden_spike"
+      },
+      {
+        "type": "item",
+        "id": "spikyspikes:stone_spike"
+      },
+      {
+        "type": "item",
+        "id": "spikyspikes:iron_spike"
+      },
+      {
+        "type": "item",
+        "id": "spikyspikes:golden_spike"
+      },
+      {
+        "type": "item",
+        "id": "spikyspikes:diamond_spike"
+      },
+      {
+        "type": "item",
+        "id": "spikyspikes:netherite_spike"
+      }
+    ]
+  }
+}

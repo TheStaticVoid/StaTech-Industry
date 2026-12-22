@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "id": "gun_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.gun_upgrades",
+    "fallback": "Gun Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:ammo_mod_overpressure_recoil"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:oem_stock_unfolded"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:oem_stock_tactical"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:oem_stock_light"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:oem_stock_removed"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:extended_mag_1"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:extended_mag_2"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:extended_mag_3"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:light_extended_mag_1"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:light_extended_mag_2"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:light_extended_mag_3"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:shotgun_extended_mag_1"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:shotgun_extended_mag_2"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:shotgun_extended_mag_3"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:sniper_extended_mag_1"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:sniper_extended_mag_2"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:sniper_extended_mag_3"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:ammo_mod_i"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:ammo_mod_hp"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:ammo_mod_slug"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:ammo_mod_fmj"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:ammo_mod_he"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

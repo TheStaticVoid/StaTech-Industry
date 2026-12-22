@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "railings",
+  "name": {
+    "translate": "collapsible_groups.group.railings",
+    "fallback": "Railings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:zinc_catwalk_railing"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_catwalk_railing"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:copper_catwalk_railing"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:iron_catwalk_railing"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_catwalk_railing"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:andesite_catwalk_railing"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:copper_railing"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:gold_railing"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:iron_railing"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:black_wood_railing"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:white_wood_railing"
+      }
+    ]
+  }
+}

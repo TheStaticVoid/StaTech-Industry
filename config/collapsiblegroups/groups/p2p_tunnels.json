@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "p2p_tunnels",
+  "name": {
+    "translate": "collapsible_groups.group.p2p_tunnels",
+    "fallback": "P2P Tunnels"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:light_p2p_tunnel"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fe_p2p_tunnel"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_p2p_tunnel"
+      },
+      {
+        "type": "item",
+        "id": "ae2:item_p2p_tunnel"
+      },
+      {
+        "type": "item",
+        "id": "ae2:redstone_p2p_tunnel"
+      },
+      {
+        "type": "item",
+        "id": "ae2:me_p2p_tunnel"
+      }
+    ]
+  }
+}

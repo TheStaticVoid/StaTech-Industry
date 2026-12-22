@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "network_cables",
+  "name": {
+    "translate": "collapsible_groups.group.network_cables",
+    "fallback": "Network Cables"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "morered:black_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:red_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:green_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:brown_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:blue_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:purple_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:cyan_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:light_gray_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:gray_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:pink_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:lime_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:yellow_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:light_blue_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:magenta_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:orange_network_cable"
+      },
+      {
+        "type": "item",
+        "id": "morered:white_network_cable"
+      }
+    ]
+  }
+}

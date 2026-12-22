@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "colored_grass",
+  "name": {
+    "translate": "collapsible_groups.group.colored_grass",
+    "fallback": "Colored Grass"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:white_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:orange_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magenta_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_blue_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:yellow_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lime_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pink_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gray_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_gray_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cyan_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:purple_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blue_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brown_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:green_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:red_short_grass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:black_short_grass"
+      }
+    ]
+  }
+}

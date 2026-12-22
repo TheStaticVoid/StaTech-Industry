@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "mob_models",
+  "name": {
+    "translate": "collapsible_groups.group.mob_models",
+    "fallback": "Mob Models"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "kubejs:fish_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:drowned_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:breeze_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:phantom_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:rabbit_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:witch_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:guardian_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:wither_skeleton_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:blaze_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:magma_cube_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:zombie_piglin_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:ghast_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:slime_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:creeper_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:spider_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:squid_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:chicken_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:cow_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:sheep_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:pig_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:skeleton_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:zombie_model"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:enderman_model"
+      }
+    ]
+  }
+}

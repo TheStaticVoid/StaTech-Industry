@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_stripped_logs",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_stripped_logs",
+    "fallback": "Spectrum Stripped Logs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:stripped_slate_noxcap_stem"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_ebony_noxcap_stem"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_ivory_noxcap_stem"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_chestnut_noxcap_stem"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_weeping_gala_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_white_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_orange_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_magenta_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_light_blue_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_yellow_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_lime_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_pink_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_gray_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_light_gray_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_cyan_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_purple_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_blue_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_brown_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_green_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_red_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stripped_black_log"
+      }
+    ]
+  }
+}

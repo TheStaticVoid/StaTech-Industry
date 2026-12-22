@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "id": "mi_buckets",
+  "name": {
+    "translate": "collapsible_groups.group.mi_buckets",
+    "fallback": "MI Buckets"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "modern_industrialization:acetylene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:acrylic_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:acrylic_glue_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:heavy_water_steam_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:heavy_water_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:heavy_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:fluorine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:ethylene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:ethylbenzene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:ethanol_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:drilling_fluid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:dragons_blood_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:diethyl_ether_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:diesel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:diborane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:deuterium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:cryofluid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:crude_oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:creosote_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:core_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:concrete_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:chromium_hydrochloric_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:chloroform_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:chlorine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:caprolactam_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:butadiene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:brine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:boron_trifluoride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:boosted_diesel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:blood_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:biodiesel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:beryllium_sulfate_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:beryllium_hydroxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:beryllium_chloride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:benzene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:argon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:ammonia_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:acrylonitrile_butadiene_styrene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:acrylonitrile_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:helium_3_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:helium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:helium_plasma_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:high_pressure_heavy_water_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:high_pressure_heavy_water_steam_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:high_pressure_steam_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:high_pressure_water_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:hydrochloric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:hydrofluoric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:hydrogen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:impure_liquid_nether_star_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:impure_resonating_fluid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:light_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:liquid_air_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:liquid_ender_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:lithium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:lubricant_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:manganese_sulfuric_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:methane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:molten_borosilicate_glass_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:molten_enderium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:molten_gold_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:molten_nether_star_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:molten_redstone_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:naphtha_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:neutronium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:nitric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:nitrogen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:nutrient_rich_blood_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:nutrient_rich_liquid_ender_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:nutrient_rich_water_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:nylon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:oxygen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:pentaborane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:plant_oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:platinum_sulfuric_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:wood_tar_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:waste_beryl_ammonia_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:vinyl_chloride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:tritium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:toluene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:tetrafluoroethylene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:synthetic_rubber_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:synthetic_oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:supercritical_steam_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:sulfuric_naphtha_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:sulfuric_light_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:sulfuric_heavy_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:sulfuric_crude_oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:sulfuric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:sugar_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:styrene_butadiene_rubber_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:styrene_butadiene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:styrene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:stellar_plasma_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:steam_cracked_naphtha_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:steam_cracked_light_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:steam_cracked_heavy_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:steam_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:soldering_alloy_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:sodium_hydroxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:shale_oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:salt_water_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:raw_synthetic_oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:raw_biodiesel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:purified_platinum_sulfuric_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:propene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:polyvinyl_chloride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:polytetrafluoroethylene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:polyethylene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:uu_matter_bucket"
+      }
+    ]
+  }
+}

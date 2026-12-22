@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "create_cracked_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.create_cracked_bricks",
+    "fallback": "Create Cracked Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:cracked_blue_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cracked_dean_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cracked_scarlet_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cracked_dusk_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cracked_verdant_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cracked_red_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cracked_umber_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cracked_pearl_bricks"
+      }
+    ]
+  }
+}

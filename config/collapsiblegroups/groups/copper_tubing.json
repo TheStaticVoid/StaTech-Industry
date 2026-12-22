@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "copper_tubing",
+  "name": {
+    "translate": "collapsible_groups.group.copper_tubing",
+    "fallback": "Copper Tubing"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectral_decorations:waxed_oxidized_copper_tubing"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:waxed_weathered_copper_tubing"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:waxed_exposed_copper_tubing"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:waxed_copper_tubing"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:oxidized_copper_tubing"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:weathered_copper_tubing"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:exposed_copper_tubing"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:copper_tubing"
+      }
+    ]
+  }
+}

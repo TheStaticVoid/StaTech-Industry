@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "placards",
+  "name": {
+    "translate": "collapsible_groups.group.placards",
+    "fallback": "Placards"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:orange_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:magenta_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:light_blue_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:yellow_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:lime_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:pink_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:gray_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:light_gray_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cyan_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:purple_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:blue_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brown_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:black_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:red_placard"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:green_placard"
+      }
+    ]
+  }
+}

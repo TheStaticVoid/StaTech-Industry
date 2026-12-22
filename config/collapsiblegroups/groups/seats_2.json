@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "seats_2",
+  "name": {
+    "translate": "collapsible_groups.group.seats_2",
+    "fallback": "Seats"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "decorative_blocks:cherry_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:dark_oak_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:jungle_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:warped_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:acacia_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:birch_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:spruce_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:bamboo_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:crimson_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:mangrove_seat"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:oak_seat"
+      }
+    ]
+  }
+}

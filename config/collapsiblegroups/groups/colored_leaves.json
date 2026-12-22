@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "colored_leaves",
+  "name": {
+    "translate": "collapsible_groups.group.colored_leaves",
+    "fallback": "Colored Leaves"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:white_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:orange_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magenta_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_blue_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:yellow_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lime_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pink_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gray_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_gray_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cyan_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:purple_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blue_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brown_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:green_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:red_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:black_leaves"
+      }
+    ]
+  }
+}

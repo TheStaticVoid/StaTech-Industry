@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "storage_advanced_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.storage_advanced_upgrades",
+    "fallback": "Storage Advanced Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_pickup_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_filter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_magnet_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_feeding_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_compacting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_void_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_jukebox_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_hopper_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_alchemy_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:auto_blasting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:auto_smoking_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:auto_smelting_upgrade"
+      }
+    ]
+  }
+}

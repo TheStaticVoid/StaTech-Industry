@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_banner_patterns",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_banner_patterns",
+    "fallback": "Spectrum Banner Patterns"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:logo_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:amethyst_shard_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:amethyst_cluster_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:astrologer_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:poisonbloom_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:deep_light_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:velvet_astrologer_banner_pattern"
+      }
+    ]
+  }
+}

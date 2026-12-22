@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "create_doors",
+  "name": {
+    "translate": "collapsible_groups.group.create_doors",
+    "fallback": "Create Doors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "create:train_door"
+      },
+      {
+        "type": "item",
+        "id": "create:copper_door"
+      },
+      {
+        "type": "item",
+        "id": "create:brass_door"
+      },
+      {
+        "type": "item",
+        "id": "create:andesite_door"
+      },
+      {
+        "type": "item",
+        "id": "create:framed_glass_door"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "catwalks",
+  "name": {
+    "translate": "collapsible_groups.group.catwalks",
+    "fallback": "Catwalks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:zinc_catwalk"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_catwalk"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:copper_catwalk"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:iron_catwalk"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_catwalk"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:andesite_catwalk"
+      }
+    ]
+  }
+}

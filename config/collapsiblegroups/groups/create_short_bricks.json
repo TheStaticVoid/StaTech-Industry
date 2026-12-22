@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "create_short_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.create_short_bricks",
+    "fallback": "Create Short Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:short_blue_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:short_dean_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:short_scarlet_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:short_dusk_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:short_verdant_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:short_red_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:short_umber_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:short_pearl_bricks"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "yai_buckets",
+  "name": {
+    "translate": "collapsible_groups.group.yai_buckets",
+    "fallback": "YAI Buckets"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "yet_another_industrialization:scorching_liquid_air_bucket"
+      },
+      {
+        "type": "item",
+        "id": "yet_another_industrialization:nutrient_rich_lava_bucket"
+      },
+      {
+        "type": "item",
+        "id": "yet_another_industrialization:nutrient_rich_dragon_breath_bucket"
+      },
+      {
+        "type": "item",
+        "id": "yet_another_industrialization:impure_dragon_breath_bucket"
+      },
+      {
+        "type": "item",
+        "id": "yet_another_industrialization:gelid_liquid_air_bucket"
+      },
+      {
+        "type": "item",
+        "id": "yet_another_industrialization:dragon_breath_bucket"
+      }
+    ]
+  }
+}

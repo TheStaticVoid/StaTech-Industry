@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "create_mossy_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.create_mossy_bricks",
+    "fallback": "Create Mossy Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:mossy_blue_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:mossy_dean_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:mossy_scarlet_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:mossy_dusk_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:mossy_verdant_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:mossy_red_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:mossy_umber_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:mossy_pearl_bricks"
+      }
+    ]
+  }
+}

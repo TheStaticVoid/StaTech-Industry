@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "id": "ammo",
+  "name": {
+    "translate": "collapsible_groups.group.ammo",
+    "fallback": "Ammo"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:45acp"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:22wmr"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:9mm"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:762x25"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:46x30"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:57x28"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:58x42"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:762x39"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:545x39"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 50,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:300blk"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:556x45"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 36,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:792x57"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:68x51fury"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 48,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:308"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 60,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:762x54"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 30,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:50bmg"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 30,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:338"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 48,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:357mag"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 42,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:500mag"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 6,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:40mm"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 48,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:45_70"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 48,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:50ae"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 36,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:30_06"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 6,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:rpg_rocket"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:ammo",
+            "components": {
+              "minecraft:max_stack_size": 36,
+              "minecraft:custom_data": {
+                "AmmoId": "tacz:12g"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2274 @@
+{
+  "schema_version": 1,
+  "id": "memories",
+  "name": {
+    "translate": "collapsible_groups.group.memories",
+    "fallback": "Memories"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:red"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:yellow"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:bat"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:eraser"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 0,
+                "id": "minecraft:parrot"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:piglin"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 15,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:squid"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:guardian"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:tropical_fish"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:pink"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:mule"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:horse"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 10,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 5,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:goat"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 3,
+                "id": "minecraft:parrot"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:cave_spider"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 0,
+                "id": "minecraft:sheep"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:cat"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:wither"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 64
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:spider"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:tadpole"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 0,
+                "id": "minecraft:axolotl"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 1,
+                "id": "minecraft:parrot"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:elder_guardian"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 64
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:lime"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:magma_cube"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:dolphin"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:ghast"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:llama"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:mooshroom",
+                "Type": "brown"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:magenta"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:cow"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:illusioner"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:koi"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:egg_laying_wooly_pig"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:mooshroom",
+                "Type": "red"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:enderman"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:pig"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:endermite"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 11,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:cod"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:evoker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:creeper"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:vex"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:allay"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:vindicator"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:turtle"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 4,
+                "id": "minecraft:parrot"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:drowned"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:glow_squid"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:breeze"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 3,
+                "id": "minecraft:axolotl"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:wither_skeleton"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:ender_dragon"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 64
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 6,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:black"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:villager"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 32
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:pillager"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:slime"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:wandering_trader"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 3,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:frog",
+                "variant": "minecraft:warm"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 8,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:white"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:salmon"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:stray"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:fox",
+                "Type": "snow"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:zombie_villager"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 32
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:witch"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:crawfish"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:husk"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:preservation_turret"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:zombie_horse"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:polar_bear"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:hoglin"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:rabbit"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 4,
+                "id": "minecraft:axolotl"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 12,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 2,
+                "id": "minecraft:axolotl"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:gray"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 2,
+                "id": "minecraft:parrot"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:purple"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 7,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:zombie"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:blue"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:iron_golem"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 0,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:wolf"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 14,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:silverfish"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:brown"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:kindling"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:ravager"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 32
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:chicken"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:light_gray"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:green"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:phantom"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 1,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:fox",
+                "Type": "red"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:skeleton_horse"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:donkey"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:frog",
+                "variant": "minecraft:cold"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 13,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:blaze"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:camel"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:snow_golem"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:pufferfish"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 4,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:panda"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:skeleton"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:warden"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:zoglin"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:orange"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:zombified_piglin"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:bee"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:ocelot"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:piglin_brute"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:strider"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 9,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Variant": 1,
+                "id": "minecraft:axolotl"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 16,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:armadillo"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:cyan"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "spectrum:lizard",
+                "color": "spectrum:light_blue"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "Color": 2,
+                "id": "minecraft:shulker"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:bogged"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:frog",
+                "variant": "minecraft:temperate"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 4
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:memory",
+            "components": {
+              "minecraft:entity_data": {
+                "id": "minecraft:sniffer"
+              },
+              "spectrum:memory": {
+                "ticks_to_manifest": 16
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

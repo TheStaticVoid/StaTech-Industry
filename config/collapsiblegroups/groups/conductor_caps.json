@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "conductor_caps",
+  "name": {
+    "translate": "collapsible_groups.group.conductor_caps",
+    "fallback": "Conductor Caps"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "railways:white_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:orange_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:magenta_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:light_blue_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:yellow_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:lime_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:pink_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:gray_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:light_gray_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:cyan_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:purple_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:blue_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:brown_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:green_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:red_conductor_cap"
+      },
+      {
+        "type": "item",
+        "id": "railways:black_conductor_cap"
+      }
+    ]
+  }
+}

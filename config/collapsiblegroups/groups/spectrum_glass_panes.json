@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_glass_panes",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_glass_panes",
+    "fallback": "Spectrum Glass Panes"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:hummingstone_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:topaz_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:amethyst_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:citrine_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:onyx_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:moonstone_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:radiant_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_topaz_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_amethyst_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_citrine_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_onyx_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_moonstone_glass_pane"
+      }
+    ]
+  }
+}

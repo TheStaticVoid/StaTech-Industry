@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "sugar_sticks",
+  "name": {
+    "translate": "collapsible_groups.group.sugar_sticks",
+    "fallback": "Sugar Sticks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:sugar_stick"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:topaz_sugar_stick"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:amethyst_sugar_stick"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:citrine_sugar_stick"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:onyx_sugar_stick"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:moonstone_sugar_stick"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "iron_to_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.iron_to_upgrades",
+    "fallback": "Iron to Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_to_gold_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_to_diamond_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_to_netherite_tier_upgrade"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "logs",
+  "name": {
+    "translate": "collapsible_groups.group.logs",
+    "fallback": "Logs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_log"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_log"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_log"
+      },
+      {
+        "type": "item",
+        "id": "culturaldelights:avocado_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_stem"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_stem"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:aeronos_stem"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:strophar_stem"
+      }
+    ]
+  }
+}

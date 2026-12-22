@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "portable_mega_item_cells",
+  "name": {
+    "translate": "collapsible_groups.group.portable_mega_item_cells",
+    "fallback": "Portable MEGA Item Cells"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "megacells:portable_item_cell_256m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:portable_item_cell_64m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:portable_item_cell_16m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:portable_item_cell_4m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:portable_item_cell_1m"
+      }
+    ]
+  }
+}

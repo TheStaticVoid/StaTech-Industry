@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "cabinets",
+  "name": {
+    "translate": "collapsible_groups.group.cabinets",
+    "fallback": "Cabinets"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "nomansland:pine_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:oak_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:spruce_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:birch_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:jungle_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:acacia_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:dark_oak_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:mangrove_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:cherry_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:bamboo_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:crimson_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:warped_cabinet"
+      }
+    ]
+  }
+}

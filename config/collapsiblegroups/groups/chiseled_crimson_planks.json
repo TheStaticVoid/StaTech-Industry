@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_crimson_planks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_crimson_planks",
+    "fallback": "Chiseled Crimson Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:vertical/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:stacked/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:shipping_crate/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:paneling/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:log_bordered/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:large/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_smooth/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_large/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:braid/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_horizontal/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_paneling/crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_vertical/crimson_planks"
+      }
+    ]
+  }
+}

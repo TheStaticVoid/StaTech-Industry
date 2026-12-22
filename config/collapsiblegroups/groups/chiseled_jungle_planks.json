@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_jungle_planks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_jungle_planks",
+    "fallback": "Chiseled Jungle Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:vertical/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:stacked/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:shipping_crate/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:paneling/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:log_bordered/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:large/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_smooth/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_large/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_vertical/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_paneling/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_horizontal/jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:braid/jungle_planks"
+      }
+    ]
+  }
+}

@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_mob_heads",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_mob_heads",
+    "fallback": "Spectrum Mob Heads"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:allay_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:axolotl_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:axolotl_cyan_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:axolotl_gold_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:axolotl_leucistic_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:axolotl_wild_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:bat_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:bee_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blaze_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:camel_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cat_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cave_spider_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chicken_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cod_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cow_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:dolphin_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:donkey_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:drowned_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:elder_guardian_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:enderman_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:endermite_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:evoker_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:fox_red_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:fox_arctic_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:frog_cold_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:frog_temperate_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:frog_warm_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:ghast_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:glow_squid_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:goat_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:guardian_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:hoglin_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:horse_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:husk_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:illusioner_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:iron_golem_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_red_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_purple_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_pink_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_orange_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_magenta_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_lime_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_light_gray_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_light_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_green_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_gray_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_cyan_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_brown_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_black_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:sheep_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:salmon_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:ravager_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:rabbit_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pufferfish_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:polar_bear_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pillager_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pig_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:phantom_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:parrot_red_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:parrot_green_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:parrot_gray_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:parrot_yellow_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:parrot_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:panda_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:ocelot_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:mule_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:mooshroom_red_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:mooshroom_brown_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magma_cube_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:llama_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_white_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:shulker_yellow_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:silverfish_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:skeleton_horse_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:slime_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:sniffer_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:snow_golem_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:spider_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:squid_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:stray_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:strider_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:tadpole_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:tropical_fish_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:turtle_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:vex_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:villager_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:vindicator_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:wandering_trader_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:warden_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:witch_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:wither_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:wolf_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:zoglin_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:zombie_horse_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:zombie_villager_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:zombified_piglin_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:armadillo_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:breeze_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:bogged_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:piglin_brute_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:egg_laying_wooly_pig_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:eraser_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:kindling_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_black_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_brown_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:crawfish_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:koi_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:splinterspawn_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:marrow_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:preservation_turret_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_yellow_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_red_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_purple_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_pink_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_orange_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_magenta_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_lime_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_light_gray_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_light_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_green_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_gray_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_cyan_head"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_white_head"
+      }
+    ]
+  }
+}

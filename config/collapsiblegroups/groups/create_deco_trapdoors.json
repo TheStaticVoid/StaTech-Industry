@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "create_deco_trapdoors",
+  "name": {
+    "translate": "collapsible_groups.group.create_deco_trapdoors",
+    "fallback": "Create Deco Trapdoors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "iden_decor:air_vent"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:zinc_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:andesite_trapdoor"
+      }
+    ]
+  }
+}

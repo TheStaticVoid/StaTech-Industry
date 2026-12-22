@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "id": "spawn_eggs",
+  "name": {
+    "translate": "collapsible_groups.group.spawn_eggs",
+    "fallback": "Spawn Eggs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:allay_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:armadillo_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:axolotl_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bat_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bee_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:billhook_bass_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:blaze_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bogged_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:buddy_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:breeze_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:camel_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cat_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cave_spider_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chicken_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:goose_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cod_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cow_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:creeper_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:deer_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dolphin_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:donkey_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:drowned_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:elder_guardian_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:enderman_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:endermite_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:evoker_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:fox_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:frog_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:ghast_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:glow_squid_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:goat_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:guardian_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:trader_llama_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tadpole_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:strider_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stray_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:squid_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spider_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:snow_golem_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:sniffer_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:slime_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:skeleton_horse_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:skeleton_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:silverfish_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:shulker_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:sheep_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:salmon_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:ravager_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:rabbit_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pufferfish_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polar_bear_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:plunderer_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pillager_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:piglin_brute_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:piglin_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pig_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:phantom_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:parrot_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:panda_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:ocelot_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mule_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mooshroom_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:magma_cube_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:llama_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:iron_golem_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:husk_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:horse_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:hoglin_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tropical_fish_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:tortoise_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:turtle_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:vex_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:villager_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:vindicator_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:wandering_trader_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warden_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:witch_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:wither_skeleton_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:wolf_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:zoglin_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:zombie_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:zombie_horse_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:zombie_villager_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:zombified_piglin_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:lunarian_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:corrupted_lunarian_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:star_crawler_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:martian_raptor_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:pygro_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:zombified_pygro_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:pygro_brute_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mogler_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:zombified_mogler_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_ram_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:sulfur_creeper_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:lunarian_wandering_trader_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:egg_laying_wooly_pig_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:preservation_turret_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:kindling_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lizard_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:eraser_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:marrow_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:crawfish_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:koi_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:splinterspawn_spawn_egg"
+      },
+      {
+        "type": "item",
+        "id": "artifacts:mimic_spawn_egg"
+      }
+    ]
+  }
+}

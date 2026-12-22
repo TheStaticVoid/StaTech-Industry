@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "support_wedges",
+  "name": {
+    "translate": "collapsible_groups.group.support_wedges",
+    "fallback": "Support Wedges"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:andesite_support_wedge"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_support_wedge"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:iron_support_wedge"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:copper_support_wedge"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_support_wedge"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:zinc_support_wedge"
+      }
+    ]
+  }
+}

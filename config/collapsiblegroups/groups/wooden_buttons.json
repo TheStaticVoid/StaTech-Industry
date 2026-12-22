@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "wooden_buttons",
+  "name": {
+    "translate": "collapsible_groups.group.wooden_buttons",
+    "fallback": "Wooden Buttons"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_button"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_button"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_button"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_button"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_button"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_button"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_button"
+      }
+    ]
+  }
+}

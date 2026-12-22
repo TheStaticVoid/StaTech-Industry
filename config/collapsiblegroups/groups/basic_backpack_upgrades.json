@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "basic_backpack_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.basic_backpack_upgrades",
+    "fallback": "Basic Backpack Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:smelting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:everlasting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:refill_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:deposit_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:restock_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:void_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:compacting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:feeding_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:magnet_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:filter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:pickup_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:anvil_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:sleeping_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:smithing_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:alchemy_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:mob_catcher_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:smoking_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:blasting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:crafting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stonecutter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:jukebox_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:tool_swapper_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:tank_upgrade"
+      }
+    ]
+  }
+}

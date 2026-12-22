@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_colored_lamps",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_colored_lamps",
+    "fallback": "Spectrum Colored Lamps"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:white_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:orange_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magenta_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_blue_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:yellow_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lime_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pink_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gray_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_gray_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cyan_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:purple_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blue_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brown_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:green_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:red_lamp"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:black_lamp"
+      }
+    ]
+  }
+}

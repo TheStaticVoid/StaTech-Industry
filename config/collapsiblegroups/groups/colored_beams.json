@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "colored_beams",
+  "name": {
+    "translate": "collapsible_groups.group.colored_beams",
+    "fallback": "Colored Beams"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectral_decorations:black_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:red_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:green_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:brown_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:blue_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:purple_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:cyan_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:gray_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:white_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:orange_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:magenta_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:yellow_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:lime_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:pink_beam"
+      }
+    ]
+  }
+}

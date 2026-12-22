@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "copper_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.copper_blocks",
+    "fallback": "Copper Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:exposed_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:copper_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_copper_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_copper"
+      }
+    ]
+  }
+}

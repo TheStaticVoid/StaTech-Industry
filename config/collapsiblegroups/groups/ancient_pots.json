@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "id": "ancient_pots",
+  "name": {
+    "translate": "collapsible_groups.group.ancient_pots",
+    "fallback": "Ancient Pots"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_1"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_1_face_happy"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_1_face_stern"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_1_wiggle"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_1_wiggle_gold"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_1_wiggle_green"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_1_wiggle_white"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_1alt"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_2"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:ancient_pot_small_6"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:ancient_pot_small_5"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:ancient_pot_small_4"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:ancient_pot_small_3"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:ancient_pot_small_2"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:ancient_pot_small_1alt"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:ancient_pot_small_1"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_6"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_5"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_4"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_3"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_2_face_stern"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "nomansland:ancient_pot",
+            "components": {
+              "nomansland:pot_variant": "nomansland:alchemist_pot_small_2_face_happy"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

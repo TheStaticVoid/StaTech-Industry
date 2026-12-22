@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "hazard_signs",
+  "name": {
+    "translate": "collapsible_groups.group.hazard_signs",
+    "fallback": "Hazard Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_alarm_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_hose_reel_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_hose_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_extinguisher_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_emergency_phone_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_emergency_ladder_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_emergency_stairs_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_emergency_exit_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_safety_arrow_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:generic_fire_safety_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:blank_fire_safety_sign"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_lapis_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_lapis_blocks",
+    "fallback": "Chiseled Lapis Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:zelda/lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:panelclassic/lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:panel/lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:ornatelayer/lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:ornate/lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:masonry/lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:large_tile/lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:chunky/lapis_block"
+      }
+    ]
+  }
+}

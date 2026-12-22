@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_diamond_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_diamond_blocks",
+    "fallback": "Chiseled Diamond Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:zelda/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:spaceblack/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:space/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:simple/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:ornatelayer/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:gem/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:fourornate/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:four/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:embossed/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crushed/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:cells/diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:bismuth/diamond_block"
+      }
+    ]
+  }
+}

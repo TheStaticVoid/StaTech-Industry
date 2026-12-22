@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "infested_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.infested_blocks",
+    "fallback": "Infested Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:infested_stone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_cobblestone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_mossy_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_cracked_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_chiseled_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_deepslate"
+      }
+    ]
+  }
+}

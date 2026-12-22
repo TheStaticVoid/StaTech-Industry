@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "iden_led_lamps",
+  "name": {
+    "translate": "collapsible_groups.group.iden_led_lamps",
+    "fallback": "Iden LED Lamps"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "iden_decor:pink_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:magenta_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:purple_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:blue_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:light_blue_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:cyan_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:red_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:orange_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:yellow_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:lime_led_lamp"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:green_led_lamp"
+      }
+    ]
+  }
+}

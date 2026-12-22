@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_glass",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_glass",
+    "fallback": "Spectrum Glass"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:moonstone_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:onyx_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:citrine_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:amethyst_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:topaz_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:hummingstone_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:radiant_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_topaz_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_amethyst_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_citrine_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_onyx_glass"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chiseled_moonstone_glass"
+      }
+    ]
+  }
+}

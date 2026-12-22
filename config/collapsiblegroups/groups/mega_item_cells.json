@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "mega_item_cells",
+  "name": {
+    "translate": "collapsible_groups.group.mega_item_cells",
+    "fallback": "MEGA Item Cells"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "megacells:item_storage_cell_256m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:item_storage_cell_64m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:item_storage_cell_16m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:item_storage_cell_4m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:item_storage_cell_1m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:bulk_item_cell"
+      }
+    ]
+  }
+}

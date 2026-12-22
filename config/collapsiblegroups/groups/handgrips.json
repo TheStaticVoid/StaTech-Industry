@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "handgrips",
+  "name": {
+    "translate": "collapsible_groups.group.handgrips",
+    "fallback": "Handgrips"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_magpul_afg_2"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_se_5"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_cobra"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_rk6"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_td"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_osovets_black"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_vertical_talon"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_rk0"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_vertical_military"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_rk1_b25u"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:grip_vertical_ranger"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

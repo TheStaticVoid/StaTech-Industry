@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "sheet_metal",
+  "name": {
+    "translate": "collapsible_groups.group.sheet_metal",
+    "fallback": "Sheet Metal"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:andesite_sheet_metal"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_sheet_metal"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:iron_sheet_metal"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:copper_sheet_metal"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_sheet_metal"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:zinc_sheet_metal"
+      }
+    ]
+  }
+}

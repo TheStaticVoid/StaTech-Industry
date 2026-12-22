@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "warning_signs",
+  "name": {
+    "translate": "collapsible_groups.group.warning_signs",
+    "fallback": "Warning Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "industrially_plated:blank_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:generic_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:falling_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:toxicity_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:electricity_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:fire_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:heat_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:radiation_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:magenta_radiation_hazard_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:biohazard_sign"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "doors",
+  "name": {
+    "translate": "collapsible_groups.group.doors",
+    "fallback": "Create Deco Doors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:zinc_door"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_door"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_door"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:andesite_door"
+      }
+    ]
+  }
+}

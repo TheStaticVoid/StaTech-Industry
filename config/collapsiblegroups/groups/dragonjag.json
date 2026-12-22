@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "dragonjag",
+  "name": {
+    "translate": "collapsible_groups.group.dragonjag",
+    "fallback": "Dragonjag"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:small_red_dragonjag"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:small_yellow_dragonjag"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:small_pink_dragonjag"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:small_purple_dragonjag"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:small_black_dragonjag"
+      }
+    ]
+  }
+}

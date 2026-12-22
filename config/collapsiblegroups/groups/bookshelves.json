@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "bookshelves",
+  "name": {
+    "translate": "collapsible_groups.group.bookshelves",
+    "fallback": "Bookshelves"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:spruce_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:birch_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:jungle_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:acacia_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:dark_oak_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mangrove_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:cherry_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:bamboo_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:crimson_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:warped_bookshelf"
+      }
+    ]
+  }
+}

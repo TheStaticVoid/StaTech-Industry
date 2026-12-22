@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "locked_doors",
+  "name": {
+    "translate": "collapsible_groups.group.locked_doors",
+    "fallback": "Locked Doors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:locked_zinc_door"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:locked_industrial_iron_door"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:locked_copper_door"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:locked_brass_door"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:locked_andesite_door"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "bandages",
+  "name": {
+    "translate": "collapsible_groups.group.bandages",
+    "fallback": "Bandages"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "nomansland:bandage"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:antidote_bandage"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:medicinal_bandage"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:warding_bandage"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "sticky_notes",
+  "name": {
+    "translate": "collapsible_groups.group.sticky_notes",
+    "fallback": "Sticky Notes"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "little_big_redstone:pink_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:magenta_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:purple_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:blue_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:light_blue_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:cyan_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:green_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:lime_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:yellow_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:orange_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:red_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:brown_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:black_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:gray_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:light_gray_sticky_note"
+      },
+      {
+        "type": "item",
+        "id": "little_big_redstone:white_sticky_note"
+      }
+    ]
+  }
+}

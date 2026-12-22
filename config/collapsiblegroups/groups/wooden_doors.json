@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "wooden_doors",
+  "name": {
+    "translate": "collapsible_groups.group.wooden_doors",
+    "fallback": "Wooden Doors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:spruce_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_door"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:crude_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_door"
+      }
+    ]
+  }
+}

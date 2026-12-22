@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "boats",
+  "name": {
+    "translate": "collapsible_groups.group.boats",
+    "fallback": "Boats"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_boat"
+      }
+    ]
+  }
+}

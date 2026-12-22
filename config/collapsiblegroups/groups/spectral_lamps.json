@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "spectral_lamps",
+  "name": {
+    "translate": "collapsible_groups.group.spectral_lamps",
+    "fallback": "Spectral Lamps"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectral_decorations:white_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:orange_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:magenta_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:light_blue_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:light_blue_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:yellow_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:lime_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:pink_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:gray_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:light_gray_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:light_gray_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:cyan_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:purple_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:blue_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:brown_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:green_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:red_light"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:black_light"
+      }
+    ]
+  }
+}

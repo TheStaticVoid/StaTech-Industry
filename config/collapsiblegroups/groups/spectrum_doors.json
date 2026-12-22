@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_doors",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_doors",
+    "fallback": "Spectrum Doors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:white_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:orange_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magenta_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_blue_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:yellow_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lime_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pink_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gray_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_gray_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cyan_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:purple_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blue_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brown_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:black_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:red_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:green_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:weeping_gala_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chestnut_noxwood_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:ivory_noxwood_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:ebony_noxwood_door"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:slate_noxwood_door"
+      }
+    ]
+  }
+}

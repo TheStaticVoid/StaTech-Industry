@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_logs",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_logs",
+    "fallback": "Spectrum Logs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:weeping_gala_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:white_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:orange_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magenta_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_blue_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:yellow_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lime_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pink_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gray_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_gray_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cyan_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:purple_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blue_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brown_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:green_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:red_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:black_log"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chestnut_noxcap_stem"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:ivory_noxcap_stem"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:ebony_noxcap_stem"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:slate_noxcap_stem"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "storage_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.storage_upgrades",
+    "fallback": "Storage Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:alchemy_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:hopper_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:jukebox_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stonecutter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:crafting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:blasting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:smoking_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:smelting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:void_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:compacting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:feeding_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:magnet_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:filter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:pickup_upgrade"
+      }
+    ]
+  }
+}

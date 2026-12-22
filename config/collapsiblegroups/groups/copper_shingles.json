@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "copper_shingles",
+  "name": {
+    "translate": "collapsible_groups.group.copper_shingles",
+    "fallback": "Copper Shingles"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "create:copper_shingles"
+      },
+      {
+        "type": "item",
+        "id": "create:exposed_copper_shingles"
+      },
+      {
+        "type": "item",
+        "id": "create:weathered_copper_shingles"
+      },
+      {
+        "type": "item",
+        "id": "create:oxidized_copper_shingles"
+      },
+      {
+        "type": "item",
+        "id": "create:waxed_copper_shingles"
+      },
+      {
+        "type": "item",
+        "id": "create:waxed_exposed_copper_shingles"
+      },
+      {
+        "type": "item",
+        "id": "create:waxed_weathered_copper_shingles"
+      },
+      {
+        "type": "item",
+        "id": "create:waxed_oxidized_copper_shingles"
+      }
+    ]
+  }
+}

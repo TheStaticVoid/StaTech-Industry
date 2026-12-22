@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_iron_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_iron_blocks",
+    "fallback": "Chiseled Iron Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:brick/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:coin_heads/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:coin_tails/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crate_dark/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crate_light/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:gears/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:largeingot/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:moon/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:plates/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:rivets/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:vents/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:spaceblack/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:space/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smallingot/iron_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:simple/iron_block"
+      }
+    ]
+  }
+}

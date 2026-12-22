@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "portable_mega_fluid_cells",
+  "name": {
+    "translate": "collapsible_groups.group.portable_mega_fluid_cells",
+    "fallback": "Portable MEGA Fluid Cells"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "megacells:portable_fluid_cell_1m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:portable_fluid_cell_4m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:portable_fluid_cell_256m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:portable_fluid_cell_64m"
+      },
+      {
+        "type": "item",
+        "id": "megacells:portable_fluid_cell_16m"
+      }
+    ]
+  }
+}

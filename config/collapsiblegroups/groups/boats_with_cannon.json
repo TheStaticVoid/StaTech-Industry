@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "boats_with_cannon",
+  "name": {
+    "translate": "collapsible_groups.group.boats_with_cannon",
+    "fallback": "Boats with Cannon"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_spruce"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:nomansland/cannon_boat_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_birch"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_jungle"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_acacia"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:nomansland/cannon_boat_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:nomansland/cannon_boat_walnut"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:nomansland/cannon_boat_willow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_cherry"
+      }
+    ]
+  }
+}

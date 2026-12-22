@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "wooden_trapdoors",
+  "name": {
+    "translate": "collapsible_groups.group.wooden_trapdoors",
+    "fallback": "Wooden Trapdoors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:crude_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_trapdoor"
+      }
+    ]
+  }
+}

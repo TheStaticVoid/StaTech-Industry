@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "create_long_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.create_long_bricks",
+    "fallback": "Create Long Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:long_blue_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:long_dean_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:long_scarlet_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:long_dusk_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:long_verdant_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:long_red_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:long_umber_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:long_pearl_bricks"
+      }
+    ]
+  }
+}

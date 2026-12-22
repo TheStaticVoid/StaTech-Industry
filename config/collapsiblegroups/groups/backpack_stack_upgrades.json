@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "backpack_stack_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.backpack_stack_upgrades",
+    "fallback": "Backpack Stack Upgrades and Downgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_starter_tier"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_1"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_3"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_downgrade_tier_3"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_downgrade_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_downgrade_tier_1"
+      }
+    ]
+  }
+}

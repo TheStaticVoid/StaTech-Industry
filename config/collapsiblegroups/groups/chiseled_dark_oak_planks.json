@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_dark_oak_planks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_dark_oak_planks",
+    "fallback": "Chiseled Dark Oak Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:vertical/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:stacked/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:shipping_crate/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:paneling/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:log_bordered/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:large/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_smooth/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_large/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_vertical/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_paneling/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_horizontal/dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:braid/dark_oak_planks"
+      }
+    ]
+  }
+}

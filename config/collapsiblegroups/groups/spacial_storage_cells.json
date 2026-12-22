@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "spacial_storage_cells",
+  "name": {
+    "translate": "collapsible_groups.group.spacial_storage_cells",
+    "fallback": "Spacial Storage Cells"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:spatial_storage_cell_128"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spatial_storage_cell_16"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spatial_storage_cell_2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "trimmed_planks",
+  "name": {
+    "translate": "collapsible_groups.group.trimmed_planks",
+    "fallback": "Trimmed Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_warped_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_bamboo_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_cherry_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_mangrove_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_willow_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_walnut_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_maple_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_pine_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_oak_planks"
+      }
+    ]
+  }
+}

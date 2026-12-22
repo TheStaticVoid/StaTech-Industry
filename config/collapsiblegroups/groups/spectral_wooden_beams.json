@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "spectral_wooden_beams",
+  "name": {
+    "translate": "collapsible_groups.group.spectral_wooden_beams",
+    "fallback": "Spectral Wooden Beams"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectral_decorations:warped_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:crimson_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:cherry_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:mangrove_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:bamboo_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:acacia_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:jungle_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:dark_oak_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:birch_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:spruce_beam"
+      },
+      {
+        "type": "item",
+        "id": "spectral_decorations:oak_beam"
+      }
+    ]
+  }
+}

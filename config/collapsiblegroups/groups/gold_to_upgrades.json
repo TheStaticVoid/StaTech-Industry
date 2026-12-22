@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "gold_to_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.gold_to_upgrades",
+    "fallback": "Gold to Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:gold_to_netherite_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:gold_to_diamond_tier_upgrade"
+      }
+    ]
+  }
+}

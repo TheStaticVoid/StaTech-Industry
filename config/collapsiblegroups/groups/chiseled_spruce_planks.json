@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_spruce_planks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_spruce_planks",
+    "fallback": "Chiseled Spruce Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:vertical/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:stacked/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:shipping_crate/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:paneling/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:log_bordered/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:large/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_smooth/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_large/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_vertical/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_paneling/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_horizontal/spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:braid/spruce_planks"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "iden_colored_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.iden_colored_bricks",
+    "fallback": "Iden Colored Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "iden_decor:blue_bricks"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:light_gray_bricks"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:gray_bricks"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:black_bricks"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:red_bricks"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:white_bricks"
+      }
+    ]
+  }
+}

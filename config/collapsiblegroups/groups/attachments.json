@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "attachments",
+  "name": {
+    "translate": "collapsible_groups.group.attachments",
+    "fallback": "Attachments"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:laser_lopro"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:laser_ngal"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:laser_nightstick"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:laser_compact"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:laser_peq6"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

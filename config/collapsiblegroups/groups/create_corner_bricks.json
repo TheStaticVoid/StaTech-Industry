@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "create_corner_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.create_corner_bricks",
+    "fallback": "Create Corner Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:corner_blue_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:corner_dean_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:corner_scarlet_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:corner_dusk_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:corner_verdant_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:corner_red_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:corner_umber_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:corner_pearl_bricks"
+      }
+    ]
+  }
+}

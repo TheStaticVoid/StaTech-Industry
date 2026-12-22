@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "prohibition_signs",
+  "name": {
+    "translate": "collapsible_groups.group.prohibition_signs",
+    "fallback": "Prohibition Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "industrially_plated:blank_prohibition_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:generic_prohibition_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_entry_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_swimming_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_smoking_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_eating_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_drinking_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_pets_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_open_fire_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_touching_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_weapons_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_mining_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_cutting_trees_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_littering_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:no_shearing_sign"
+      }
+    ]
+  }
+}

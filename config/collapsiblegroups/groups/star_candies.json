@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "star_candies",
+  "name": {
+    "translate": "collapsible_groups.group.star_candies",
+    "fallback": "Star Candies"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:sugary_star_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:mellow_star_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gleaming_star_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:enchanted_star_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magnificent_star_candy"
+      }
+    ]
+  }
+}

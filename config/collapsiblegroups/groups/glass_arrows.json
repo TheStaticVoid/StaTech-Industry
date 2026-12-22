@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "glass_arrows",
+  "name": {
+    "translate": "collapsible_groups.group.glass_arrows",
+    "fallback": "Glass Arrows"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:moonstone_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:onyx_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:citrine_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:amethyst_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:topaz_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:malachite_glass_arrow"
+      }
+    ]
+  }
+}

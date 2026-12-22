@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "plating_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.plating_blocks",
+    "fallback": "Plating Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "industrially_plated:white_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:blue_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:light_blue_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:cyan_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:light_gray_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:purple_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:gray_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:magenta_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:black_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:pink_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:brown_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:red_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:orange_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:yellow_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:lime_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:green_plating_block"
+      }
+    ]
+  }
+}

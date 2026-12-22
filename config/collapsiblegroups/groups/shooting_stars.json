@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "shooting_stars",
+  "name": {
+    "translate": "collapsible_groups.group.shooting_stars",
+    "fallback": "Shooting Stars"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:glistering_shooting_star"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:fiery_shooting_star"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:colorful_shooting_star"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pristine_shooting_star"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gemstone_shooting_star"
+      }
+    ]
+  }
+}

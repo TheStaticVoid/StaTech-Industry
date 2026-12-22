@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_oak_planks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_oak_planks",
+    "fallback": "Chiseled Oak Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:vertical/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:stacked/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:shipping_crate/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:paneling/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:log_bordered/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:large/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_smooth/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_large/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_vertical/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_paneling/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_horizontal/oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:braid/oak_planks"
+      }
+    ]
+  }
+}

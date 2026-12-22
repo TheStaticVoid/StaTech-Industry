@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "illuminant_rods",
+  "name": {
+    "translate": "collapsible_groups.group.illuminant_rods",
+    "fallback": "Illuminant Rods"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_pink"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_magenta"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_purple"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_blue"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_cyan"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_green"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_lime"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_yellow"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_orange"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_red"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_brown"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_black"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_gray"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:rodlamp"
+      }
+    ]
+  }
+}

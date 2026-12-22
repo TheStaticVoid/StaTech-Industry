@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "fluid_cells",
+  "name": {
+    "translate": "collapsible_groups.group.fluid_cells",
+    "fallback": "Fluid Cells"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_256k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_1k"
+      }
+    ]
+  }
+}

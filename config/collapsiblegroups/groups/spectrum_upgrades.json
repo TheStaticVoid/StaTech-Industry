@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_upgrades",
+    "fallback": "Spectrum Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_speed"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_speed2"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_speed3"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_efficiency"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_efficiency2"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_yield"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_yield2"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_experience"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:upgrade_experience2"
+      }
+    ]
+  }
+}

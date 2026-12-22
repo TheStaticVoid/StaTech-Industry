@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "way_signs",
+  "name": {
+    "translate": "collapsible_groups.group.way_signs",
+    "fallback": "Way Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_spruce"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:nomansland/way_sign_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_birch"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_jungle"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_acacia"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:nomansland/way_sign_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:nomansland/way_sign_walnut"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:nomansland/way_sign_willow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_cherry"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_crimson"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_warped"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ad_astra/way_sign_aeronos"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ad_astra/way_sign_glacian"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ad_astra/way_sign_strophar"
+      }
+    ]
+  }
+}

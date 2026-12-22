@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "ei_buckets",
+  "name": {
+    "translate": "collapsible_groups.group.ei_buckets",
+    "fallback": "EI Buckets"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extended_industrialization:potassium_hydroxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "extended_industrialization:potassium_chloride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "extended_industrialization:phosphoric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "extended_industrialization:npk_fertilizer_bucket"
+      },
+      {
+        "type": "item",
+        "id": "extended_industrialization:manure_bucket"
+      },
+      {
+        "type": "item",
+        "id": "extended_industrialization:honey_bucket"
+      },
+      {
+        "type": "item",
+        "id": "extended_industrialization:distilled_water_bucket"
+      },
+      {
+        "type": "item",
+        "id": "extended_industrialization:composted_manure_bucket"
+      },
+      {
+        "type": "item",
+        "id": "extended_industrialization:blazing_essence_bucket"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "backpack_stack_conversion_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.backpack_stack_conversion_upgrades",
+    "fallback": "Backpack Stack Conversion Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion"
+      }
+    ]
+  }
+}

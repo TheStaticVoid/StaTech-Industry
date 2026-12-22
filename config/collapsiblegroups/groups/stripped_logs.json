@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "stripped_logs",
+  "name": {
+    "translate": "collapsible_groups.group.stripped_logs",
+    "fallback": "Stripped Logs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:stripped_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_spruce_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_birch_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_jungle_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_mangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_cherry_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_bamboo_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_crimson_stem"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_warped_stem"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_dark_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_acacia_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_pine_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_maple_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_walnut_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_willow_log"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:stripped_twisted_log"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:stripped_glacian_log"
+      }
+    ]
+  }
+}

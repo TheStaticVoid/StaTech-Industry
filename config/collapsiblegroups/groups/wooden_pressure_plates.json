@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "wooden_pressure_plates",
+  "name": {
+    "translate": "collapsible_groups.group.wooden_pressure_plates",
+    "fallback": "Wooden Pressure Plates"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_pressure_plate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_acacia_planks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_acacia_planks",
+    "fallback": "Chiseled Acacia Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:vertical/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:stacked/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:shipping_crate/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:paneling/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:log_bordered/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:large/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_smooth/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_large/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_vertical/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_paneling/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_horizontal/acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:braid/acacia_planks"
+      }
+    ]
+  }
+}

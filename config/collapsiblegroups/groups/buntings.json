@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "buntings",
+  "name": {
+    "translate": "collapsible_groups.group.buntings",
+    "fallback": "Buntings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_white"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_gray"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_black"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_brown"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_red"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_orange"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_yellow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_lime"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_green"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_cyan"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_blue"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_purple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_magenta"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:bunting_pink"
+      }
+    ]
+  }
+}

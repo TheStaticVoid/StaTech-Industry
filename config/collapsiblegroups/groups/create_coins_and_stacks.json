@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "create_coins_and_stacks",
+  "name": {
+    "translate": "collapsible_groups.group.create_coins_and_stacks",
+    "fallback": "Create Coins and Stacks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:zinc_coinstack"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_coinstack"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:copper_coinstack"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:iron_coinstack"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_coinstack"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:netherite_coinstack"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:gold_coinstack"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:zinc_coin"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_coin"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:copper_coin"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:iron_coin"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_coin"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:netherite_coin"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:gold_coin"
+      }
+    ]
+  }
+}

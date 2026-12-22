@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "safe_signs",
+  "name": {
+    "translate": "collapsible_groups.group.safe_signs",
+    "fallback": "Safe Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "industrially_plated:blank_safety_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:arrow_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:exit_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:walk_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:disabled_access_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:stairs_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:ladder_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:medical_cross_sign"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "mesh_fences",
+  "name": {
+    "translate": "collapsible_groups.group.mesh_fences",
+    "fallback": "Mesh Fences"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:zinc_mesh_fence"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_mesh_fence"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:copper_mesh_fence"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:iron_mesh_fence"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_mesh_fence"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:andesite_mesh_fence"
+      }
+    ]
+  }
+}

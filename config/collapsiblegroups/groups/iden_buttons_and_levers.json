@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "iden_buttons_and_levers",
+  "name": {
+    "translate": "collapsible_groups.group.iden_buttons_and_levers",
+    "fallback": "Iden Buttons and Levers"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "iden_decor:emergency_lever"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:heavy_lever"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:valve_switch"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:power_switch"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:light_switch"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:gate_button"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:heavy_button"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:blast_lever"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:electrical_panel"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:keyboard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "cookbooks",
+  "name": {
+    "translate": "collapsible_groups.group.cookbooks",
+    "fallback": "Cookbooks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:imbrifer_cookbook"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:imperial_cookbook"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:melochites_cookbook_vol_1"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:melochites_cookbook_vol_2"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brewers_handbook"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:poisoners_handbook"
+      }
+    ]
+  }
+}

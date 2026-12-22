@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "boards",
+  "name": {
+    "translate": "collapsible_groups.group.boards",
+    "fallback": "Boards"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:warped_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:crimson_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:bamboo_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:cherry_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:mangrove_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:acacia_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:dark_oak_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:jungle_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:spruce_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:birch_boards"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:oak_boards"
+      }
+    ]
+  }
+}

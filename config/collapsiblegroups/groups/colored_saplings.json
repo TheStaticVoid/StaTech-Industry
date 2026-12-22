@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "colored_saplings",
+  "name": {
+    "translate": "collapsible_groups.group.colored_saplings",
+    "fallback": "Colored Saplings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:black_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:red_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:green_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brown_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blue_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:purple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cyan_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_gray_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gray_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pink_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lime_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:yellow_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_blue_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magenta_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:orange_sapling"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:white_sapling"
+      }
+    ]
+  }
+}

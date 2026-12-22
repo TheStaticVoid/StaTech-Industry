@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "wooden_planks",
+  "name": {
+    "translate": "collapsible_groups.group.wooden_planks",
+    "fallback": "Wooden Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_planks"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_planks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_planks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:aeronos_planks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:strophar_planks"
+      }
+    ]
+  }
+}

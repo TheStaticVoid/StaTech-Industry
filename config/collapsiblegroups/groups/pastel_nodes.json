@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "pastel_nodes",
+  "name": {
+    "translate": "collapsible_groups.group.pastel_nodes",
+    "fallback": "Pastel Nodes"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:connection_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:ink_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:provider_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:sender_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:storage_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gather_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:fluid_provider_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:fluid_sender_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:fluid_storage_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:fluid_gather_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:omni_provider_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:omni_sender_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:omni_storage_node"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:omni_gather_node"
+      }
+    ]
+  }
+}

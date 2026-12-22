@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "wooden_railings",
+  "name": {
+    "translate": "collapsible_groups.group.wooden_railings",
+    "fallback": "Wooden Railings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:warped_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:crimson_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:bamboo_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:cherry_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:mangrove_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:acacia_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:dark_oak_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:jungle_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:spruce_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:birch_railing"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:oak_railing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "banner_patterns",
+  "name": {
+    "translate": "collapsible_groups.group.banner_patterns",
+    "fallback": "Banner Patterns"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "supplementaries:dragon_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:guster_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:flow_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:piglin_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:globe_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mojang_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:skull_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:creeper_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:flower_banner_pattern"
+      }
+    ]
+  }
+}

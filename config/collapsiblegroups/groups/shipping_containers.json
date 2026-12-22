@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "shipping_containers",
+  "name": {
+    "translate": "collapsible_groups.group.shipping_containers",
+    "fallback": "Shipping Containers"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:white_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:orange_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:magenta_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:light_blue_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:yellow_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:lime_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:pink_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:gray_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:light_gray_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:cyan_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:purple_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:blue_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brown_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:black_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:red_shipping_container"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:green_shipping_container"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_nether_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_nether_bricks",
+    "fallback": "Chiseled Nether Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:mosaic/nether_brick"
+      },
+      {
+        "type": "item",
+        "id": "chisel:pillar/nether_brick"
+      },
+      {
+        "type": "item",
+        "id": "chisel:slant/nether_brick"
+      }
+    ]
+  }
+}

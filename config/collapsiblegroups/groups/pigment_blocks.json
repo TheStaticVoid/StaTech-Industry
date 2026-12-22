@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "pigment_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.pigment_blocks",
+    "fallback": "Pigment Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:black_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:red_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:green_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brown_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blue_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:purple_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cyan_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_gray_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gray_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pink_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lime_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:yellow_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_blue_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magenta_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:orange_block"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:white_block"
+      }
+    ]
+  }
+}

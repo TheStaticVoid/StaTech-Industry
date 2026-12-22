@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "glowblocks",
+  "name": {
+    "translate": "collapsible_groups.group.glowblocks",
+    "fallback": "GlowBlocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:white_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:orange_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:magenta_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_blue_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:yellow_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:lime_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pink_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:gray_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:light_gray_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:cyan_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:purple_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:blue_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:red_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:green_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:brown_glowblock"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:black_glowblock"
+      }
+    ]
+  }
+}

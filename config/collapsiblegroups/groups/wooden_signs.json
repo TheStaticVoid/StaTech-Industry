@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "wooden_signs",
+  "name": {
+    "translate": "collapsible_groups.group.wooden_signs",
+    "fallback": "Wooden Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_sign"
+      }
+    ]
+  }
+}

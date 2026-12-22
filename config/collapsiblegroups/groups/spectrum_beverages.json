@@ -1,0 +1,1871 @@
+{
+  "schema_version": 1,
+  "id": "spectrum_beverages",
+  "name": {
+    "translate": "collapsible_groups.group.spectrum_beverages",
+    "fallback": "Spectrum Beverages"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:freigeist"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "rum",
+                "color": 10505507
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 33,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:absorption",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "mint_schnapps",
+                "color": 1231480
+              },
+              "spectrum:beverage": {
+                "days_aged": 144,
+                "alcohol_percent": 39,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 1,
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "enchanted_apple_cider",
+                "color": 16745539
+              },
+              "spectrum:beverage": {
+                "days_aged": 216,
+                "alcohol_percent": 69,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:absorption",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 2,
+                    "duration": 3600
+                  },
+                  {
+                    "id": "minecraft:regeneration",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 2,
+                    "duration": 400
+                  },
+                  {
+                    "id": "minecraft:fire_resistance",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "sawblade_holly_cider",
+                "color": 15573110
+              },
+              "spectrum:beverage": {
+                "days_aged": 36,
+                "alcohol_percent": 3,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:toughness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "porter",
+                "color": 4857125
+              },
+              "spectrum:beverage": {
+                "days_aged": 12,
+                "alcohol_percent": 2,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:resistance",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "rabbit_poison",
+                "color": 9518003
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 5,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:frenzy",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "sedatives"
+                    ],
+                    "duration": 3600
+                  },
+                  {
+                    "id": "minecraft:blindness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 40
+                  },
+                  {
+                    "id": "minecraft:poison",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk",
+                      "honey"
+                    ],
+                    "duration": 3600
+                  },
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 1,
+                    "duration": 2400
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "mead",
+                "color": 16757819
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:fire_resistance",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "apple_cider",
+                "color": 15032656
+              },
+              "spectrum:beverage": {
+                "days_aged": 36,
+                "alcohol_percent": 3,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "beer",
+                "color": 16762703
+              },
+              "spectrum:beverage": {
+                "days_aged": 12,
+                "alcohol_percent": 2,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:haste",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "glass_peach_liquor",
+                "color": 13723654
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:projectile_rebound",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "plum_cider",
+                "color": 13453929
+              },
+              "spectrum:beverage": {
+                "days_aged": 36,
+                "alcohol_percent": 3,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "spectrum:swiftness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "verdigris_wine",
+                "color": 4237444
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:somnolence",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "sedatives"
+                    ],
+                    "amplifier": 1,
+                    "duration": 12000
+                  },
+                  {
+                    "id": "minecraft:weakness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 12000
+                  },
+                  {
+                    "id": "minecraft:slowness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 12000
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "velvet_brandy",
+                "color": 15383295
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 13,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:eternal_slumber",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "frenzy"
+                    ],
+                    "duration": 6000
+                  },
+                  {
+                    "id": "spectrum:somnolence",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "sedatives"
+                    ],
+                    "duration": 12000
+                  },
+                  {
+                    "id": "spectrum:swiftness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 12000
+                  },
+                  {
+                    "id": "spectrum:magic_annulation",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 12000
+                  },
+                  {
+                    "id": "spectrum:lightweight",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 12000
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "glow_berry_liquor",
+                "color": 16760721
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:swiftness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:glowing",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 4800
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "berry_liquor",
+                "color": 16729462
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:health_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "fruit_shnaps",
+                "color": 14450014
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 33,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "moonshine",
+                "color": 14151663
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:invisibility",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 1200
+                  },
+                  {
+                    "id": "spectrum:lightweight",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 1200
+                  },
+                  {
+                    "id": "minecraft:jump_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 1200
+                  },
+                  {
+                    "id": "minecraft:slowness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 2,
+                    "duration": 1200
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "spiked_mullet_wine",
+                "color": 10365209
+              },
+              "spectrum:beverage": {
+                "days_aged": 144,
+                "alcohol_percent": 20,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 1,
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:blindness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "myceylon_apple_juice",
+                "color": 12018987
+              },
+              "spectrum:beverage": {
+                "days_aged": 12,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:absorption",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "spectrum:nourishing",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "myceylon_liquor",
+                "color": 16040760
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:absorption",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "glow_berry_cider",
+                "color": 16769123
+              },
+              "spectrum:beverage": {
+                "days_aged": 36,
+                "alcohol_percent": 3,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:swiftness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:glowing",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 4800
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "poisonous_vodka",
+                "color": 14938088
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 33,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:poison",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk",
+                      "honey"
+                    ],
+                    "amplifier": 2,
+                    "duration": 600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "night_cream",
+                "color": 12982783
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 54,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:eternal_slumber",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "frenzy"
+                    ],
+                    "duration": 6000
+                  },
+                  {
+                    "id": "spectrum:effect_prolonging",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 4,
+                    "duration": 1200
+                  },
+                  {
+                    "id": "spectrum:deadly_poison",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk",
+                      "honey"
+                    ],
+                    "amplifier": 2,
+                    "duration": 1200
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "malt_beer",
+                "color": 8272724
+              },
+              "spectrum:beverage": {
+                "days_aged": 12,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:haste",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "spectrum:nourishing",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "ale",
+                "color": 14847529
+              },
+              "spectrum:beverage": {
+                "days_aged": 12,
+                "alcohol_percent": 2,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:health_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "glass_peach_cider",
+                "color": 15573110
+              },
+              "spectrum:beverage": {
+                "days_aged": 36,
+                "alcohol_percent": 3,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:projectile_rebound",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "advocaat",
+                "color": 15191723
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:nourishing",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "tequila",
+                "color": 13496958
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 33,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:swiftness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "gatorwine",
+                "color": 16745538
+              },
+              "spectrum:beverage": {
+                "days_aged": 12,
+                "alcohol_percent": 22,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:swiftness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 3,
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 3,
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:weakness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:nausea",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 36000
+                  },
+                  {
+                    "id": "spectrum:deadly_poison",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk",
+                      "honey"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "hare_bane_creme",
+                "color": 16035689
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:jump_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "sawblade_holly_liquor",
+                "color": 13723654
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:toughness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "gin",
+                "color": 16437201
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 33,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:luck",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "sarsaparilla",
+                "color": 45289259
+              },
+              "spectrum:beverage": {
+                "days_aged": 18,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:instant_health",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 1
+                  },
+                  {
+                    "id": "spectrum:nourishing",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 1,
+                    "duration": 4800
+                  },
+                  {
+                    "id": "minecraft:unluck",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 1,
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "camomillesque",
+                "color": 15517767
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 7,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:calming",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "sedatives"
+                    ],
+                    "amplifier": 1,
+                    "duration": 12000
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "vodka",
+                "color": 14938088
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 33,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "spectrum:nectered_viognier"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:morchella"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "damassine",
+                "color": 7558132
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 33,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:regeneration",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "berry_cider",
+                "color": 14819906
+              },
+              "spectrum:beverage": {
+                "days_aged": 36,
+                "alcohol_percent": 3,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:health_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  },
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "lager",
+                "color": 12080430
+              },
+              "spectrum:beverage": {
+                "days_aged": 12,
+                "alcohol_percent": 2,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:lava_gliding",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "plum_liquor",
+                "color": 13255032
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "mint_cream",
+                "color": 2752440
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "spectrum:another_roll",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "apple_liquor",
+                "color": 16729462
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "amplifier": 1,
+                    "duration": 9600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "artemisa",
+                "color": 8055418
+              },
+              "spectrum:beverage": {
+                "days_aged": 72,
+                "alcohol_percent": 17,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:regeneration",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 800
+                  },
+                  {
+                    "id": "minecraft:blindness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 600
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spectrum:infused_beverage",
+            "components": {
+              "spectrum:infused_beverage": {
+                "variant": "golden_apple_cider",
+                "color": 15560510
+              },
+              "spectrum:beverage": {
+                "days_aged": 144,
+                "alcohol_percent": 48,
+                "thickness": 1.0
+              },
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:absorption",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 3600
+                  },
+                  {
+                    "id": "minecraft:regeneration",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "protected_by_totem",
+                      "milk"
+                    ],
+                    "duration": 160
+                  }
+                ]
+              },
+              "spectrum:is_preview_item": {}
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "spectrum:pure_alcohol"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:reprise"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:suspicious_brew"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:evernectar"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:aqua_regia"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:chrysocolla"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:jade_wine"
+      }
+    ]
+  }
+}

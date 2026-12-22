@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "iden_doors",
+  "name": {
+    "translate": "collapsible_groups.group.iden_doors",
+    "fallback": "Iden Doors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "iden_decor:wooden_clear_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:wooden_tile_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:wooden_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:white_wooden_clear_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:white_wooden_tile_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:white_wooden_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:black_wooden_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:yellow_metal_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:white_metal_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:grid_metal_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:green_office_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:black_office_door"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:core_door"
+      }
+    ]
+  }
+}

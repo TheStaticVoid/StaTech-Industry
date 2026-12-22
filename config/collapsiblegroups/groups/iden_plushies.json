@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "iden_plushies",
+  "name": {
+    "translate": "collapsible_groups.group.iden_plushies",
+    "fallback": "Iden Plushies"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "iden_decor:plushie_wd"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:plushie_rafa"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:plushie_wow"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:plushie_dino"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:plushie_red"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:plushie_doli"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:plushie_iden"
+      }
+    ]
+  }
+}

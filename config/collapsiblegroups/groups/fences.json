@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "fences",
+  "name": {
+    "translate": "collapsible_groups.group.fences",
+    "fallback": "Fences"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_fence"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_fence"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_fence"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_fence"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:nether_brick_fence"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:ancient_plating_fence"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "wireless_terminals",
+  "name": {
+    "translate": "collapsible_groups.group.wireless_terminals",
+    "fallback": "Wireless Terminals"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2wtlib:wireless_universal_terminal"
+      },
+      {
+        "type": "item",
+        "id": "ae2wtlib:wireless_pattern_access_terminal"
+      },
+      {
+        "type": "item",
+        "id": "ae2:wireless_crafting_terminal"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:wireless_ex_pat"
+      },
+      {
+        "type": "item",
+        "id": "ae2wtlib:wireless_pattern_encoding_terminal"
+      },
+      {
+        "type": "item",
+        "id": "merequester:wireless_requester_terminal"
+      },
+      {
+        "type": "item",
+        "id": "ae2:wireless_terminal"
+      }
+    ]
+  }
+}

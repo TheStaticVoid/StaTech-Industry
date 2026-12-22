@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "iden_windows",
+  "name": {
+    "translate": "collapsible_groups.group.iden_windows",
+    "fallback": "Iden Windows"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "iden_decor:white_lattice_window"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:white_panel_window"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:white_half_window"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:black_lattice_window"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:black_panel_window"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:black_half_window"
+      }
+    ]
+  }
+}

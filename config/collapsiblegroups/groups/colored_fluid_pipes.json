@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "colored_fluid_pipes",
+  "name": {
+    "translate": "collapsible_groups.group.colored_fluid_pipes",
+    "fallback": "Colored Fluid Pipes"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "modern_industrialization:white_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:light_gray_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:gray_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:black_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:brown_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:red_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:orange_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:yellow_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:lime_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:green_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:cyan_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:light_blue_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:blue_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:purple_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:magenta_fluid_pipe"
+      },
+      {
+        "type": "item",
+        "id": "modern_industrialization:pink_fluid_pipe"
+      }
+    ]
+  }
+}

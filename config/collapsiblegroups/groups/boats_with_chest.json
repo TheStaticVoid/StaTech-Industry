@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "boats_with_chest",
+  "name": {
+    "translate": "collapsible_groups.group.boats_with_chest",
+    "fallback": "Boats with Chest"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_chest_boat"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_birch_planks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_birch_planks",
+    "fallback": "Chiseled Birch Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:vertical/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:stacked/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:shipping_crate/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:paneling/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:log_bordered/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:large/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_smooth/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased_large/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:encased/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_vertical/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_paneling/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:crude_horizontal/birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "chisel:braid/birch_planks"
+      }
+    ]
+  }
+}

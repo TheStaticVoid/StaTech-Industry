@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "cut_copper",
+  "name": {
+    "translate": "collapsible_groups.group.cut_copper",
+    "fallback": "Cut Copper"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_cut_copper"
+      }
+    ]
+  }
+}

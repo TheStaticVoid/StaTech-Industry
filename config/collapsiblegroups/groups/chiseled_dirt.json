@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_dirt",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_dirt",
+    "fallback": "Chiseled Dirt"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:vertical/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:reinforcedcobble/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:reinforced/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:panel/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:layer/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:horizontal/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:happy/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:cobble/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:chunky/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:bricks3/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:bricks2/dirt"
+      },
+      {
+        "type": "item",
+        "id": "chisel:bricks/dirt"
+      }
+    ]
+  }
+}

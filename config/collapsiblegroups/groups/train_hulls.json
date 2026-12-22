@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "train_hulls",
+  "name": {
+    "translate": "collapsible_groups.group.train_hulls",
+    "fallback": "Train Hulls"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:zinc_hull"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:industrial_iron_hull"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:copper_hull"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:iron_hull"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:brass_hull"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:andesite_hull"
+      }
+    ]
+  }
+}

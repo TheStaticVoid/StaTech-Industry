@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "supports_2",
+  "name": {
+    "translate": "collapsible_groups.group.supports_2",
+    "fallback": "Supports"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "decorative_blocks:cherry_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:dark_oak_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:jungle_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:warped_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:acacia_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:birch_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:spruce_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:bamboo_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:crimson_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:mangrove_support"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:oak_support"
+      }
+    ]
+  }
+}

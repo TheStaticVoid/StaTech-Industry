@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_glass",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_glass",
+    "fallback": "Chiseled Glass"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:thin/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:thick/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:streak/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:stone/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:steelframe/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:shale/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:screen/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:ornatesteel_old/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:ornatesteel/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:noborder/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:light/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:japanese2/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:japanese/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:ironfencemodern/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:dungeon/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:chrono/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:chinese2/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:chinese/glass"
+      },
+      {
+        "type": "item",
+        "id": "chisel:bubble/glass"
+      }
+    ]
+  }
+}

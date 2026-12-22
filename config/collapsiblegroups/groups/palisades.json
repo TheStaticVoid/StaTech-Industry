@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "palisades",
+  "name": {
+    "translate": "collapsible_groups.group.palisades",
+    "fallback": "Palisades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "decorative_blocks:cherry_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:dark_oak_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:jungle_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:warped_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:acacia_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:birch_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:spruce_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:bamboo_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:crimson_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:mangrove_palisade"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:oak_palisade"
+      }
+    ]
+  }
+}

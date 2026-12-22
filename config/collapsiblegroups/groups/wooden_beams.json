@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "wooden_beams",
+  "name": {
+    "translate": "collapsible_groups.group.wooden_beams",
+    "fallback": "Wooden Beams"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "decorative_blocks:cherry_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:dark_oak_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:jungle_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:warped_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:acacia_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:birch_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:spruce_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:crimson_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:mangrove_beam"
+      },
+      {
+        "type": "item",
+        "id": "decorative_blocks:oak_beam"
+      }
+    ]
+  }
+}

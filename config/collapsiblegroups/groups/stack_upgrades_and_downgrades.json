@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "stack_upgrades_and_downgrades",
+  "name": {
+    "translate": "collapsible_groups.group.stack_upgrades_and_downgrades",
+    "fallback": "Stack Upgrades and Downgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_plus"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_3"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_5"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_1"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "advanced_backpack_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.advanced_backpack_upgrades",
+    "fallback": "Advanced Backpack Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_pickup_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_filter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_magnet_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_feeding_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_compacting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_void_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_restock_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_deposit_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_refill_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_jukebox_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_tool_swapper_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_alchemy_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:advanced_mob_catcher_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:auto_smelting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:auto_smoking_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:auto_blasting_upgrade"
+      }
+    ]
+  }
+}

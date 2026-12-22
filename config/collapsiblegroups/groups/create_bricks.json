@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "create_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.create_bricks",
+    "fallback": "Create Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:blue_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:dean_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:scarlet_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:dusk_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:verdant_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:umber_bricks"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:pearl_bricks"
+      }
+    ]
+  }
+}

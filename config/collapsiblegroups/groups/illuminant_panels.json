@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "illuminant_panels",
+  "name": {
+    "translate": "collapsible_groups.group.illuminant_panels",
+    "fallback": "Illuminant Panels"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_pink"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_magenta"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_purple"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_blue"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_cyan"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_green"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_lime"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_gray"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_yellow"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_orange"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_red"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_brown"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel_black"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:illuminant_panel"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "rock_candies",
+  "name": {
+    "translate": "collapsible_groups.group.rock_candies",
+    "fallback": "Rock Candies"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "spectrum:rock_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:topaz_rock_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:amethyst_rock_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:citrine_rock_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:onyx_rock_candy"
+      },
+      {
+        "type": "item",
+        "id": "spectrum:moonstone_rock_candy"
+      }
+    ]
+  }
+}

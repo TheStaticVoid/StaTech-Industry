@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "metal_shelves",
+  "name": {
+    "translate": "collapsible_groups.group.metal_shelves",
+    "fallback": "Metal Shelves"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "iden_decor:metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:mangrove_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:bamboo_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:warped_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:crimsom_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:cherry_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:dark_oak_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:jungle_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:spruce_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:birch_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:acacia_metal_shelf"
+      },
+      {
+        "type": "item",
+        "id": "iden_decor:oak_metal_shelf"
+      }
+    ]
+  }
+}

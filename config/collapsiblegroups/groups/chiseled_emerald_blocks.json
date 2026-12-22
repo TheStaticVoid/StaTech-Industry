@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "chiseled_emerald_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.chiseled_emerald_blocks",
+    "fallback": "Chiseled Emerald Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chisel:zelda/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:smooth/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:prism/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:panelclassic/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:panel/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:ornate/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:masonry/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:goldborder/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:fourornate/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:four/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:circular/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:chunky/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:cells/emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "chisel:bismuth/emerald_block"
+      }
+    ]
+  }
+}

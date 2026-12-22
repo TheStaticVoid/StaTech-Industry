@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "goat_horns",
+  "name": {
+    "translate": "collapsible_groups.group.goat_horns",
+    "fallback": "Goat Horns"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:goat_horn",
+            "components": {
+              "minecraft:instrument": "minecraft:dream_goat_horn"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:goat_horn",
+            "components": {
+              "minecraft:instrument": "minecraft:yearn_goat_horn"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:goat_horn",
+            "components": {
+              "minecraft:instrument": "minecraft:call_goat_horn"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:goat_horn",
+            "components": {
+              "minecraft:instrument": "minecraft:admire_goat_horn"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:goat_horn",
+            "components": {
+              "minecraft:instrument": "minecraft:feel_goat_horn"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:goat_horn",
+            "components": {
+              "minecraft:instrument": "minecraft:seek_goat_horn"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:goat_horn",
+            "components": {
+              "minecraft:instrument": "minecraft:sing_goat_horn"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:goat_horn",
+            "components": {
+              "minecraft:instrument": "minecraft:ponder_goat_horn"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

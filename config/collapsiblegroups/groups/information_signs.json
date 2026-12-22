@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "information_signs",
+  "name": {
+    "translate": "collapsible_groups.group.information_signs",
+    "fallback": "Information Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "industrially_plated:dispose_of_trash_properly_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:wear_safety_footwear_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:wear_respirator_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:wear_eye_protection_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:wear_head_protection_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:wear_ear_protection_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:generic_instruction_sign"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:blank_instruction_sign"
+      }
+    ]
+  }
+}

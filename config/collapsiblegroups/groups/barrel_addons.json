@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "barrel_addons",
+  "name": {
+    "translate": "collapsible_groups.group.barrel_addons",
+    "fallback": "Barrel Addons"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_mirage"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_ptilopsis"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_wraith"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:deagle_golden_long_barrel"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:bayonet_6h3"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:bayonet_m9"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_brake_cyclone_d2"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_compensator_trident"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_vulture"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_brake_timeless50"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_choke_sg"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_sg"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_brake_mastiff_sg"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_brake_trex"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_socom_rc1"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_knight_qd"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_ursus"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_silencer_phantom_s1"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_brake_cthulhu"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "tacz:attachment",
+            "components": {
+              "minecraft:custom_data": {
+                "AttachmentId": "tacz:muzzle_brake_pioneer"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

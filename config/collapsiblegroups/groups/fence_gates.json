@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "fence_gates",
+  "name": {
+    "translate": "collapsible_groups.group.fence_gates",
+    "fallback": "Fence Gates"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_fence_gate"
+      }
+    ]
+  }
+}

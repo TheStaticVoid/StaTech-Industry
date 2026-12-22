@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "create_deco_signs",
+  "name": {
+    "translate": "collapsible_groups.group.create_deco_signs",
+    "fallback": "Create Deco Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "createdeco:decal_warning"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_creeper"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_skull"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_flow"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_ice"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_radioactive"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_top_left"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_up"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_top_right"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_left"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_cross"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_right"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_down_left"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_down"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_down_right"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_fluid"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_fire"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_electrical"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_fire_diamond"
+      },
+      {
+        "type": "item",
+        "id": "createdeco:decal_no_entry"
+      }
+    ]
+  }
+}

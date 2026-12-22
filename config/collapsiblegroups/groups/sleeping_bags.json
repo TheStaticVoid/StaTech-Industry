@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "sleeping_bags",
+  "name": {
+    "translate": "collapsible_groups.group.sleeping_bags",
+    "fallback": "Sleeping Bags"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_black"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_red"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_green"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_brown"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_blue"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_purple"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_cyan"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_gray"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_pink"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_lime"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_yellow"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_magenta"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_orange"
+      },
+      {
+        "type": "item",
+        "id": "comforts:sleeping_bag_white"
+      }
+    ]
+  }
+}

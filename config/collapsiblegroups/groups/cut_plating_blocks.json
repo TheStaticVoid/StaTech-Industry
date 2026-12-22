@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "cut_plating_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.cut_plating_blocks",
+    "fallback": "Cut Plating Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "industrially_plated:white_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:light_gray_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:gray_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:black_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:brown_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:red_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:orange_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:yellow_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:lime_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:green_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:cyan_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:light_blue_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:blue_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:purple_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:magenta_cut_plating"
+      },
+      {
+        "type": "item",
+        "id": "industrially_plated:pink_cut_plating"
+      }
+    ]
+  }
+}

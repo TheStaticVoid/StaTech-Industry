@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "copper_to_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.copper_to_upgrades",
+    "fallback": "Copper to Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_to_netherite_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_to_diamond_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_to_gold_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_to_iron_tier_upgrade"
+      }
+    ]
+  }
+}

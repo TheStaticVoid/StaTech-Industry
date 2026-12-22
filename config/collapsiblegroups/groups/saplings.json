@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "saplings",
+  "name": {
+    "translate": "collapsible_groups.group.saplings",
+    "fallback": "Saplings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "architects_palette:twisted_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pale_cherry_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:red_maple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:yellow_birch_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:autumnal_oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "culturaldelights:avocado_sapling"
+      }
+    ]
+  }
+}

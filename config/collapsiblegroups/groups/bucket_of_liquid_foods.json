@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "bucket_of_liquid_foods",
+  "name": {
+    "translate": "collapsible_groups.group.bucket_of_liquid_foods",
+    "fallback": "Bucket of Liquid Foods"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "delightfulcreators:tomato_sauce_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:hot_cocoa_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:melon_juice_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:apple_cider_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:beetroot_soup_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:chicken_soup_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:noodle_soup_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:pumpkin_soup_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:vegetable_soup_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:fish_stew_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:beef_stew_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:rabbit_stew_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:mushroom_stew_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:glow_berry_custard_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:ratatouille_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:dog_food_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:baked_cod_stew_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:bone_broth_bucket"
+      },
+      {
+        "type": "item",
+        "id": "delightfulcreators:cooked_rice_bucket"
+      }
+    ]
+  }
+}
