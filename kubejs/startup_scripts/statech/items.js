@@ -777,6 +777,18 @@ StartupEvents.registry('item', (event) => {
 
     event.create('quantum_motor');
 
+    // -- EXTRA DYES -- //
+
+
+    event.create('statech:maroon_dye');
+    event.create('statech:pine_green_dye');
+    event.create('statech:chartreuse_dye');
+    event.create('statech:olive_green_dye');
+    event.create('statech:turquoise_dye');
+    event.create('statech:royal_blue_dye');
+    event.create('statech:sea_green_dye');
+    event.create('statech:vermilion_dye');
+
     // -- BRONZE EQUIPMENT -- //
 
     event

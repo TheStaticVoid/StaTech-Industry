@@ -41,6 +41,55 @@ ServerEvents.recipes((event) => {
         })
         .id(st('jon_bartman'));
 
+    // -- DYES -- //
+
+function createDyeRecipes(newDye, dyeIngredient1, dyeIngredient2) {
+        let newDyeID = newDye.split(':')[1]
+        event.shapeless(`2x ${newDye}`, [dyeIngredient1, dyeIngredient2]).id(st('shapeless_' + newDyeID)),
+        mixer(
+            event,
+            st('mixer_shapeless_' + newDyeID),
+            2,
+            100,
+            [
+                { amount: 1, item: dyeIngredient1 },
+                { amount: 1, item: dyeIngredient2 },
+            ],
+            [{ amount: 2, item: newDye }]
+        ),
+        mixer(
+            event,
+            st('mixer_synthetic_oil_' + newDyeID),
+            2,
+            100,
+            [{ amount: 1, item: newDye, probability: 0 }],
+            [{ amount: 1, item: newDye }],
+            [{ amount: 100, fluid: mi('synthetic_oil') }]
+        ),
+        mixer(
+            event,
+            st('mixer_benzene_' + newDyeID),
+            2,
+            100,
+            [{ amount: 1, item: newDye, probability: 0 }],
+            [{ amount: 1, item: newDye }],
+            [{ amount: 25, fluid: mi('benzene') }]
+        )
+}
+const newDyesAndIngredients = [
+    ['statech:maroon_dye', mc('red_dye'), mc('black_dye')],
+    ['statech:pine_green_dye', mc('green_dye'), mc('black_dye')],
+    ['statech:olive_green_dye', mc('green_dye'), mc('lime_dye')],
+    ['statech:turquoise_dye', mc('white_dye'), mc('cyan_dye')],
+    ['statech:royal_blue_dye', mc('blue_dye'), mc('black_dye')],
+    ['statech:sea_green_dye', mc('cyan_dye'), mc('black_dye')],
+    ['statech:vermilion_dye', mc('red_dye'), mc('orange_dye')],
+    ['statech:chartreuse_dye', mc('green_dye'), mc('yellow_dye')],
+];
+    newDyesAndIngredients.forEach((newDye) =>{
+        createDyeRecipes(newDye[0], newDye[1], newDye[2])
+    })
+
     // ------------------- //
     // -- STATECH COINS -- //
     // ------------------- //
