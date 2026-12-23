@@ -133,6 +133,11 @@ RecipeViewerEvents.removeEntriesCompletely('item', (event) => {
     ];
     UNUSED_YAI.forEach((id) => event.remove(id));
 
+    const UNUSED_CREATERAILWAYS = [
+        /^railways:.*_paint_pitcher$/,
+    ];
+    UNUSED_CREATERAILWAYS.forEach((id) => event.remove(id));
+
     const UNUSED_CREATEADDITION = [
         ca('biomass'),
         ca('biomass_pellet'),
@@ -280,6 +285,7 @@ RecipeViewerEvents.removeEntriesCompletely('fluid', (event) => {
         /^create_dragons_plus:.*/,
         mi('dragons_blood'), // might want to do something with this in the future
         mi('impure_resonating_fluid'), // might want to do something with this in the future
+        csr('paint'),
     ];
     UNUSED_FLD.forEach((id) => event.remove(id));
 });
