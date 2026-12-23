@@ -1,38 +1,26 @@
 
 # #----------------------------------------------------------------------
-# CSC config version. If this value is different from the current CSC version, the old config will be archived and a fresh config will be generated.
-ConfigVersion = "3.30.63"
+# CSC config version. Updates preserve supported settings, add missing defaults and comment out unsupported entries.
+ConfigVersion = "3.34.78"
 
 # #----------------------------------------------------------------------
-#     Welcome to CSC! CSC (formerly Create:SchematicChecker | Create: Schematic Validator)
-# is a blueprint scanning mod specifically designed for Create and all its addons. It helps prevent any known potential or malicious exploits.
-# These exploits include, but are not limited to: item duplication, server lag or crashes, unauthorized access to creative items, and even server control takeover.
-# Triggering these issues only requires uploading a blueprint with modified parameters, making server disruption extremely easy. With a schematic cannon, anyone can freely
-# damage the server at minimal cost and in very little time.
-#   This mod was specifically designed to solve these issues and permanently fix blueprint vulnerabilities in Create!
-# CSC allows users to customize blacklist tags and blocks, define exclusion rules, and configure detailed validation behavior for schematics.
-# Thanks to the universal nature of schematics, CSC can scan and validate content from Create and all its related mods!
-# If users opt in, CSC can even connect online to automatically sync rule updates to the local server. Whenever the CSC team discovers a new exploit,
-# the configuration file will be updated automatically, allowing potential threats to be removed without restarting the server.
-# Choose a language you want to use     zh_cn / zh_tw / ja_jp / en_us 
+# CSC checks Create schematics. Run /csc reload to apply configuration changes.
+# Available languages are zh_cn / zh_tw / ja_jp / en_us.
 Language = "en_us"
 
 UUID = "2ad73377-0be6-4229-be46-da80238e2937"
 
 [core]
     # #----------------------------------------------------------------------
-    # Enable CSC (Create:Schematic Checker) or not
+    # Check schematics on upload. This does not turn off manual scans, backups or online tasks.
     Enable = true
     # #----------------------------------------------------------------------
     # The time if checker is timeout!
-    DelayTime = 10
     # #----------------------------------------------------------------------
-    # Whether to show the startup security notice for mod id whitelist mode
+    # Show the mod whitelist status to each operator on login, once per server start or change of mode or notice setting.
     ShowWhitelistModeNotice = false
     # #----------------------------------------------------------------------
     # Whether to remove entities. When set to true, entities inside the schematic will be cleared, except those listed in the whitelist.
-    # Enabling this feature can prevent all potential entity NBT duplication exploits, and also block armor stands from obtaining creative items.
-    # It is recommended to enable this feature!
     KillEntity = true
     # #----------------------------------------------------------------------
     # Whether to enable mod id whitelist mode. Recommended to enable, as it can directly eliminate blueprint vulnerabilities caused by unfamiliar mods
@@ -97,7 +85,7 @@ UUID = "2ad73377-0be6-4229-be46-da80238e2937"
         "minecraft:structure_block",
         "minecraft:kelp" ]
     # #----------------------------------------------------------------------
-    # BanTag. If any block has tag in this list will be cleared!
+    # Check block and entity data for listed tags. A match may flag the schematic or remove an entry.
     BanTag = [
         "AttributeModifiers",
         "run_command",
@@ -106,23 +94,21 @@ UUID = "2ad73377-0be6-4229-be46-da80238e2937"
         "minecraft:container",
         "minecraft:attribute_modifiers" ]
     # #----------------------------------------------------------------------
-    # When the KillEntity feature is set to false, this feature will be enabled. Any entity listed here will be removed from the schematic.
-    # However, entities in the whitelist cannot be removed, so do not use the same ID in both lists.
+    # Entities listed here are removed from schematics whether KillEntity is enabled or disabled.
+    # The ban list takes priority over the whitelist when an ID matches both lists.
     # Block/entity ID lists support * in the path only. The namespace must match exactly. Example: create:*_valve_handle matches create:brass_valve_handle; * does not match across the colon.
     BanEntity = [
         "minecraft:armor_stand",
         "create:crafting_blueprint" ]
     # #----------------------------------------------------------------------
-    # Entities in the whitelist. They must not conflict with the blacklist. Once added, these entities will be preserved when the KillEntity feature is enabled.
-    # Note: Only the entities listed below will be validated by the algorithm. Other entities will retain their NBT data using default matching.
-    # Matchable item: Super Glue.
+    # Entities listed here are exempt from KillEntity, but can still be removed by the ban list or other checks.
     # Block/entity ID lists support * in the path only. The namespace must match exactly. Example: create:*_valve_handle matches create:brass_valve_handle; * does not match across the colon.
     whitelistEntity = [
         "create:super_glue" ]
 
 [debug]
     # #----------------------------------------------------------------------
-    # Whether to output the list of detected blueprint items in the chat. This may flood the chat, but it shows block statistics within the blueprint.
+    # Log block counts by ID to the server console and CSC log. Large schematics can produce many lines.
     DebugTotalBlock = true
     # #----------------------------------------------------------------------
     # Whether to broadcast cheaters and cheating blueprints when CSC detects a cheating blueprint
@@ -138,12 +124,12 @@ UUID = "2ad73377-0be6-4229-be46-da80238e2937"
 
 [function]
     # #----------------------------------------------------------------------
-    # Whether to check the integrity of belts in the blueprint. If incomplete, the blueprint will be considered vulnerable, as belts spanning thousands of blocks can lag the server.
-    # It may also cause chunk data to include belt entities, increasing bandwidth usage. Additionally, incomplete belts can duplicate shafts and belts.
+    # Compare the number of belt segments with the expected length of each belt.
+    # Belts with incomplete segment data are still handled according to TryRemoveBeltNotKill when this check is off.
     checkBelt = true
     # #----------------------------------------------------------------------
-    # When incomplete belts are detected, whether to remove them instead of blocking the entire blueprint.
-    # This feature is still in Beta. It allows the blueprint to be printed normally, but incomplete belts will not be printed.
+    # Remove mismatched belts within the count limit. If disabled, reject the schematic on any detected mismatch.
+    # If segment data is insufficient to identify the affected belt, remove all belts when enabled or reject the schematic when disabled.
     TryRemoveBeltNotKill = true
     # #----------------------------------------------------------------------
     # When a fluid tank controller/tank count mismatch is detected, remove mismatched fluid tanks instead of blocking the entire blueprint.
@@ -162,28 +148,28 @@ UUID = "2ad73377-0be6-4229-be46-da80238e2937"
     # Block Create's radial wrench menu packet that lets a client submit a block rotation or state change. Disabled by default; enable only when this protection is required.
     blockRadialWrenchMenuPacket = false
     # #----------------------------------------------------------------------
-    # Maximum allowed number of mismatched conveyor belts. If the number of conveyor belts with mismatched checksums in the schematic exceeds this threshold, the schematic will be deemed a cheat schematic
-    # If the number of mismatches in the schematic is less than this value, the problematic conveyor belts will be removed
+    # Reject the schematic if the number of belts with a length mismatch exceeds this limit. Negative values count as 0.
+    # At or below the limit, TryRemoveBeltNotKill determines whether to remove those belts or reject the schematic.
     maxBeltCheatLimit = 10
     # #----------------------------------------------------------------------
-    # Maximum allowed length of chain drive wheels (default is 32 in Create). If there are chain drive wheels in the schematic exceeding this distance, the schematic will be deemed a cheat schematic
-    # If the length of chain drive wheels is less than this threshold, only the problematic drive wheels will be removed
+    # Fallback chain conveyor distance when the Create setting is unavailable.
+    # Reject connections at or above the effective distance limit. Fallback values below 3 use 50 blocks.
     maxConveyorCheatDistanceLimit = 50
     # #----------------------------------------------------------------------
-    # Maximum allowed number of mismatched drive wheels. If the number of drive wheels with mismatched checksums in the schematic exceeds this threshold, the schematic will be deemed a cheat schematic
-    # If the number of checksum mismatches is less than this value, the schematic will only remove the problematic drive wheels
+    # Maximum number of chain conveyor connections with missing targets (default 10). Negative values count as 0.
+    # At or below the limit, CSC removes the broken connections and keeps the conveyors. Above the limit, CSC rejects the schematic.
     maxConveyorCheatLimit = 10
     # #----------------------------------------------------------------------
-    # Conveyor's max degree, Can't get more than 45degree in Create. Only change nbt can.
+    # Maximum chain conveyor angle in degrees (default 45). The check allows 1 degree tolerance. Negative values take effect as 0. Create geometry restrictions still apply.
     maxConveyorAllowDegree = 45
 
 [online]
     # #----------------------------------------------------------------------
-    # Whether to enable cloud-based automatic update synchronization. Note: This feature requires an internet connection!
-    # After enabling this feature, CSC will automatically synchronize the latest vulnerability exclusion rules from the cloud
-    # However, if abnormal schematics or unreadable schematics are detected, CSC will upload these schematics to the cloud to enhance cloud rules
-    # Since cloud checks require schematic samples for continuous updates, the uploaded schematics will only be used for vulnerability detection and no other purposes
-    # Enabling this feature will collect partial schematic data. Therefore, using this feature means you allow CSC to use your schematics for rule enhancement!
+    # Send periodic heartbeats. Disabled by default.
+    # CSC no longer downloads or applies online rules.
+    # The heartbeat includes the installation UUID, runtime and scan statistics.
+    # UpdateInfo controls console notices only.
+    # Sample uploads are controlled separately by online.report and are enabled by default.
     enableAutoUpdate = false
     # #----------------------------------------------------------------------
     # Whether to enable user-configured rules. When enabled, the user's additional configuration file will be used as rules to process schematics
@@ -196,7 +182,7 @@ UUID = "2ad73377-0be6-4229-be46-da80238e2937"
     # Replace: When set to Replace, the corresponding NBT tag will be replaced (only strings can be replaced). The format required is operate.replace$VariableName$Result
     enableManualConfig = false
     # #----------------------------------------------------------------------
-    # Enable automatic update reminders. When set to true, if CSC has vulnerabilities that require a version update to fix, a reminder will be sent
+    # Show version differences and service statistics received from periodic heartbeats. Turning this off does not stop requests.
     UpdateInfo = true
     # #----------------------------------------------------------------------
     # Upload samples classified as CannotCheck, Problem, Cheat, or modified by mod whitelist filtering. Default is true; samples are used only to improve CSC detection rules.
@@ -206,3 +192,10 @@ UUID = "2ad73377-0be6-4229-be46-da80238e2937"
     reportEndpoint = "https://api.torqueflux.com/v2/uploadfile/"
     # Per-installation CSC report credential. Generated once; keep it private. Removing it registers this installation as new.
     reportToken = "3a36bf7b-1a59-4327-8fb6-5493195384767b5a4847-a9b7-40d6-9373-bf4a0e28af53"
+
+
+
+
+# --- CSC: inactive settings (not loaded) ---
+# [core]
+#     DelayTime = 10
