@@ -485,9 +485,8 @@ ServerEvents.recipes((event) => {
         8,
         200,
         [
-            { amount: 1, item: mc('sticky_piston') },
+            { amount: 2, item: mc('piston') },
             { amount: 1, tag: ae('interface') },
-            { amount: 1, item: mc('piston') },
         ],
         [{ amount: 1, item: ae('storage_bus') }]
     );
