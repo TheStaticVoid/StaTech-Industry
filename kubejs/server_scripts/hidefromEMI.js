@@ -135,6 +135,7 @@ RecipeViewerEvents.removeEntriesCompletely('item', (event) => {
 
     const UNUSED_CREATERAILWAYS = [
         /^railways:.*_paint_pitcher$/,
+        csr('paint_brush'),
     ];
     UNUSED_CREATERAILWAYS.forEach((id) => event.remove(id));
 

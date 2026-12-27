@@ -6,8 +6,14 @@ Small maintenance patch.
 
 ### General Changelog
 
+- Added early game smelting recipe for Supplementaries Ash.
 - Replaced Unofficial Steam n' Rails Neoforge port with official one.
-- **Made Storage Bus crafting table the same as the assembler recipe.**
+- **Made Storage Bus crafting table recipe the same as the assembler recipe.**
+- Removed 'minecraft:water' tag from Creamed Corn.
+- Fixed missing texture flash on world load.
+- Removed fix for quartzite tagging since No Man's Land fixed it.
+- **Removed Steam n' Rails paint system and replaced it with new custom dye items.**
+- Removed Create Crushing unification.
 
 ### Companion Mod Changelog
 

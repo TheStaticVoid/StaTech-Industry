@@ -69,25 +69,24 @@ const LOCOMETAL_DYES = [
     'create:ochrum',
     'create:scorchia',
     'create:limestone',
-    'statech:maroon_dye',
-    'statech:pine_green_dye',
-    'statech:chartreuse_dye',
-    'statech:olive_green_dye',
-    'statech:turquoise_dye',
-    'statech:royal_blue_dye',
-    'statech:sea_green_dye',
-    'statech:vermilion_dye'
+    'kubejs:maroon_dye',
+    'kubejs:pine_green_dye',
+    'kubejs:chartreuse_dye',
+    'kubejs:olive_green_dye',
+    'kubejs:turquoise_dye',
+    'kubejs:royal_blue_dye',
+    'kubejs:sea_green_dye',
+    'kubejs:vermilion_dye',
 ];
 
 function getColorFromLocometalDyes(dyeID) {
     if (dyeID.includes('_dye') === true) {
         return dyeID.split(':')[1].slice(0, -4);
-    };
+    }
 
     if (dyeID.includes('_block') === true) {
         return dyeID.split(':')[1].slice(0, -6);
-    }
-    else {
+    } else {
         return dyeID.split(':')[1];
     }
 }
@@ -118,7 +117,7 @@ ServerEvents.recipes((event) => {
     // -- CREATE STEAM AND RAILS REMOVED RECIPES -- //
     const RAILWAYS_DELETED_ITEMS = [
         csr('crafting/empty_paint_pitcher'),
-        /^railways:mixing*./
+        /^railways:mixing*./,
     ];
     RAILWAYS_DELETED_ITEMS.forEach((id) => event.remove({ id: id }));
 
@@ -136,8 +135,8 @@ ServerEvents.recipes((event) => {
                     D: dye,
                 })
                 .id(st(output.split(':')[1]) + '_single')
-        )
-    };
+        );
+    }
 
     LOCOMETAL_VARIANTS_TAGS.forEach((tag, index) => {
         LOCOMETAL_DYES.forEach((dye) => {

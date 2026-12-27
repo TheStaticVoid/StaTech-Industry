@@ -22,7 +22,11 @@
 	handcarHungerMultiplier = 0.009999999776482582
 	#.
 	#Allow creative mode players to relocate trains without distance restrictions.
+	#[@cui:RequiresRelog]
 	unlimitedCreativeRelocation = false
+	#.
+	#Rollers clear snow-encased tracks when rolling over them.
+	rollersClearSnow = true
 
 #.
 #Semaphore settings
@@ -52,11 +56,6 @@
 	# Default: 10
 	# Range: 1 ~ 600
 	whistleRebindRate = 10
-	#.
-	#Maximum distance (in blocks) at which a conductor can be activated by looking at them
-	# Default: 16
-	# Range: 1 ~ 64
-	activationDistance = 16
 
 #.
 #Realism Settings
