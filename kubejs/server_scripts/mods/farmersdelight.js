@@ -1062,3 +1062,6 @@ ServerEvents.tags('block', (event) => {
         event.add(mc('sword_efficient'), seed);
     });
 });
+ServerEvents.tags('fluid', (event) => {
+    event.remove(mc('water'), cuc('creamed_corn'));
+});
