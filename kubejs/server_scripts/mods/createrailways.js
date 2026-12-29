@@ -146,3 +146,8 @@ ServerEvents.recipes((event) => {
         });
     });
 });
+
+ServerEvents.tags('fluid', (event) => {
+    // Paint hiding workaround
+    event.add('c:hidden_from_recipe_viewers', 'railways:paint');
+});

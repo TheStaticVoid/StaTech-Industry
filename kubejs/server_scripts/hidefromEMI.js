@@ -265,6 +265,7 @@ RecipeViewerEvents.removeEntriesCompletely('item', (event) => {
         mt('bedrock_fracking_array'),
         mt('distillation_megatower'),
         /^modern_industrialization:.*(cobalt).*/,
+        cm('le_fishe_au_pentaborane'),
     ];
     UNUSED_DEV.forEach((id) => event.remove(id));
 

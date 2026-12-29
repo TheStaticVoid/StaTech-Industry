@@ -56,3 +56,9 @@
 		#.
 		#If Fragile Fluid Tank should be enabled (sable integration)
 		"fluid/fragile_fluid_tank" = false
+		#.
+		#Generate missing Deployer waxing recipes that keep the Honeycomb Block
+		"recipe/deploying/waxing" = false
+		#.
+		#Allow Bulk Washing to advance unwaxed block items by one oxidation stage
+		"recipe/splashing/oxidation" = false
