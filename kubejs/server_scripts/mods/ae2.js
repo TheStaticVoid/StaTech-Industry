@@ -60,6 +60,7 @@ ServerEvents.recipes((event) => {
         ae('network/cells/spatial_storage_cell_128_cubed'),
         ae('network/parts/panels_semi_dark_monitor'),
         ae('network/parts/import_bus'),
+        ae('network/parts/storage_bus'),
         ae('network/parts/annihilation_plane_alt2'),
         ae('network/parts/annihilation_plane_alt'),
         ae('network/parts/formation_plane_alt'),
@@ -76,6 +77,10 @@ ServerEvents.recipes((event) => {
 
     // -- REMOVE ALL INSCRIBER RECIPES -- //
     event.remove({ type: ae('inscriber') });
+
+    // ----------------------- //
+    // --- SHAPED CRAFTING --- //
+    // ----------------------- //
 
     // -- CONTROLLER -- //
     event
@@ -621,6 +626,19 @@ ServerEvents.recipes((event) => {
             D: mi('digital_circuit'),
         })
         .id(st('me_requester'));
+
+    // -------------------------- //
+    // --- SHAPELESS CRAFTING --- //
+    // -------------------------- //
+
+    // -- STORAGE BUS -- //
+    event
+        .shapeless(ae('storage_bus'), [
+            mc('sticky_piston'),
+            '#ae2:interface',
+            mc('piston'),
+        ])
+        .id(st('storage_bus'));
 });
 
 ServerEvents.tags('item', (event) => {

@@ -797,6 +797,16 @@ StartupEvents.registry('item', (event) => {
 
     event.create('battery_casing');
 
+    // -- EXTRA DYES -- //
+    event.create('maroon_dye');
+    event.create('pine_green_dye');
+    event.create('chartreuse_dye');
+    event.create('olive_green_dye');
+    event.create('turquoise_dye');
+    event.create('royal_blue_dye');
+    event.create('sea_green_dye');
+    event.create('vermilion_dye');
+
     // -- BRONZE EQUIPMENT -- //
 
     event

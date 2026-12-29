@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.0.9]
+
+Small maintenance patch.
+
+### General Changelog
+
+- Added early game smelting recipe for Supplementaries Ash.
+- Replaced Unofficial Steam n' Rails Neoforge port with official one.
+- **Made Storage Bus crafting table recipe the same as the assembler recipe.**
+- Removed 'minecraft:water' tag from Creamed Corn.
+- Fixed missing texture flash on world load.
+- Removed fix for quartzite tagging since No Man's Land fixed it.
+- **Removed Steam n' Rails paint system and replaced it with new custom dye items.**
+- Removed Create Crushing unification.
+
+### Companion Mod Changelog
+
+- **Updated the companion mod to fix a crash on automatic item insertion to the NeoForge Hammer.**
+
 ## [2.0.8]
 
 Small patch to update mods and fix the artifacts recycling. Added back the Angel Ring MI recipe.

@@ -11,6 +11,9 @@ RecipeViewerEvents.removeEntries('item', (event) => {
 
     //    event.remove(['#sophisticatedstorage:all_storage']);
 });
+RecipeViewerEvents.removeEntriesCompletely('fluid', (event) => {
+    event.remove('railways:paint');
+});
 
 const armorsParts = ['helmet', 'chestplate', 'leggings', 'boots'];
 

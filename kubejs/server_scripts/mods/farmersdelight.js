@@ -658,6 +658,21 @@ ServerEvents.recipes((event) => {
             },
         ]
     );
+
+    // -------------------- //
+    // ----- SMELTING ----- //
+    // -------------------- //
+
+    // -- LOGS -> ASH -- //
+    event
+        .blasting(su('ash'), '#minecraft:logs', 0.35, 200)
+        .id(st('ash_from_logs'));
+
+    // -- RICE -> ASH -- //
+    event
+        .blasting('2x ' + su('ash'), fd('rice_panicle'), 0.35, 200)
+        .id(st('ash_from_rice'));
+
     // ------------------- //
     // ----- SMOKING ----- //
     // ------------------- //
@@ -1046,4 +1061,7 @@ ServerEvents.tags('block', (event) => {
         event.add(mc('crops'), seed);
         event.add(mc('sword_efficient'), seed);
     });
+});
+ServerEvents.tags('fluid', (event) => {
+    event.remove(mc('water'), cuc('creamed_corn'));
 });
